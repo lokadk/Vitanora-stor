@@ -1,0 +1,2 @@
+import fs from 'node:fs';
+const db=JSON.parse(fs.readFileSync(new URL('../data/vitanora-products.json',import.meta.url)));const ids=new Set();for(const p of db.products){if(ids.has(p.id))throw Error('Duplicate '+p.id);ids.add(p.id);if(!db.categories.some(c=>c.id===p.category_id))throw Error('Category '+p.id);for(const k of ['name','benefits','warnings','main_ingredient_group'])for(const l of db.languages)if(!p[k]?.[l])throw Error(`${p.id} ${k} ${l}`)}console.log(`${ids.size} products validated`);
