@@ -1,0 +1,4100 @@
+{
+  "schema_version": "1.0",
+  "store": "VITANORA",
+  "languages": [
+    "ar",
+    "fr",
+    "en"
+  ],
+  "currency": "MAD",
+  "status": "draft",
+  "notes": {
+    "ar": "الأسماء التجارية الأصلية محفوظة؛ مجموعات المكونات ليست ملصقات كاملة. لا تنشر قبل مراجعة كل منتج.",
+    "fr": "Noms commerciaux conservés; groupes d’ingrédients non exhaustifs. Vérifier chaque produit avant publication.",
+    "en": "Original commercial names retained; ingredient groups are not full labels. Review every product before publication."
+  },
+  "categories": [
+    {
+      "id": "vitamins",
+      "name": {
+        "ar": "الفيتامينات",
+        "fr": "Vitamines",
+        "en": "Vitamins"
+      }
+    },
+    {
+      "id": "minerals",
+      "name": {
+        "ar": "المعادن",
+        "fr": "Minéraux",
+        "en": "Minerals"
+      }
+    },
+    {
+      "id": "beauty",
+      "name": {
+        "ar": "الشعر والبشرة",
+        "fr": "Beauté",
+        "en": "Beauty"
+      }
+    },
+    {
+      "id": "heart",
+      "name": {
+        "ar": "صحة القلب",
+        "fr": "Santé cardiovasculaire",
+        "en": "Heart health"
+      }
+    },
+    {
+      "id": "digestion",
+      "name": {
+        "ar": "الهضم",
+        "fr": "Digestion",
+        "en": "Digestion"
+      }
+    },
+    {
+      "id": "joints",
+      "name": {
+        "ar": "المفاصل",
+        "fr": "Articulations",
+        "en": "Joints"
+      }
+    },
+    {
+      "id": "herbs",
+      "name": {
+        "ar": "الأعشاب",
+        "fr": "Plantes",
+        "en": "Botanicals"
+      }
+    },
+    {
+      "id": "sports",
+      "name": {
+        "ar": "التغذية الرياضية",
+        "fr": "Nutrition sportive",
+        "en": "Sports nutrition"
+      }
+    },
+    {
+      "id": "wellness",
+      "name": {
+        "ar": "الصحة العامة",
+        "fr": "Bien-être",
+        "en": "Wellness"
+      }
+    },
+    {
+      "id": "sexual",
+      "name": {
+        "ar": "الصحة الجنسية",
+        "fr": "Santé sexuelle",
+        "en": "Sexual wellness"
+      }
+    }
+  ],
+  "products": [
+    {
+      "id": "VT-001",
+      "slug": "solgar-skin-nails-hair-with-biotin",
+      "brand": "Solgar",
+      "commercial_name": "Skin, Nails & Hair with Biotin",
+      "name": {
+        "ar": "البيوتين — Skin, Nails & Hair with Biotin",
+        "fr": "Biotine — Skin, Nails & Hair with Biotin",
+        "en": "Skin, Nails & Hair with Biotin"
+      },
+      "category_id": "beauty",
+      "main_ingredient_group": {
+        "ar": "البيوتين",
+        "fr": "Biotine",
+        "en": "Biotin"
+      },
+      "ingredient_label_hint": "Skin, Nails & Hair with Biotin",
+      "full_ingredients": null,
+      "benefits": {
+        "ar": "يساهم في استقلاب المغذيات",
+        "fr": "Contribue au métabolisme des nutriments",
+        "en": "Supports nutrient metabolism"
+      },
+      "warnings": {
+        "ar": "قد يشوش نتائج التحاليل المخبرية",
+        "fr": "Peut fausser les analyses biologiques",
+        "en": "May interfere with laboratory tests"
+      },
+      "source": {
+        "manufacturer_catalog": "https://www.solgar.com/solgar-products?format=jelly-beans",
+        "product_url": null,
+        "evidence_reference": "https://ods.od.nih.gov/factsheets/list-all/",
+        "verification": "catalog_listed"
+      },
+      "price_mad": null,
+      "stock": null,
+      "image_url": null,
+      "publication_status": "draft",
+      "requires_label_and_claim_review": true
+    },
+    {
+      "id": "VT-002",
+      "slug": "solgar-advanced-collagen-builder",
+      "brand": "Solgar",
+      "commercial_name": "Advanced Collagen Builder",
+      "name": {
+        "ar": "مكونات حسب الملصق — Advanced Collagen Builder",
+        "fr": "Ingrédients selon étiquette — Advanced Collagen Builder",
+        "en": "Advanced Collagen Builder"
+      },
+      "category_id": "wellness",
+      "main_ingredient_group": {
+        "ar": "مكونات حسب الملصق",
+        "fr": "Ingrédients selon étiquette",
+        "en": "Ingredients per label"
+      },
+      "ingredient_label_hint": "Advanced Collagen Builder",
+      "full_ingredients": null,
+      "benefits": {
+        "ar": "لا توجد فائدة محددة معتمدة في هذا الكتالوج",
+        "fr": "Aucun bénéfice spécifique validé dans ce catalogue",
+        "en": "No specific benefit approved in this catalog"
+      },
+      "warnings": {
+        "ar": "تجب مراجعة التركيبة والتحذيرات قبل البيع",
+        "fr": "Vérifier la composition et les précautions avant vente",
+        "en": "Review formula and warnings before sale"
+      },
+      "source": {
+        "manufacturer_catalog": "https://www.solgar.com/solgar-products?format=jelly-beans",
+        "product_url": null,
+        "evidence_reference": "https://ods.od.nih.gov/factsheets/list-all/",
+        "verification": "catalog_listed"
+      },
+      "price_mad": null,
+      "stock": null,
+      "image_url": null,
+      "publication_status": "draft",
+      "requires_label_and_claim_review": true
+    },
+    {
+      "id": "VT-003",
+      "slug": "solgar-resveratrol-250-mg-with-red-wine-extract",
+      "brand": "Solgar",
+      "commercial_name": "Resveratrol 250 mg with Red Wine Extract",
+      "name": {
+        "ar": "مكونات حسب الملصق — Resveratrol 250 mg with Red Wine Extract",
+        "fr": "Ingrédients selon étiquette — Resveratrol 250 mg with Red Wine Extract",
+        "en": "Resveratrol 250 mg with Red Wine Extract"
+      },
+      "category_id": "wellness",
+      "main_ingredient_group": {
+        "ar": "مكونات حسب الملصق",
+        "fr": "Ingrédients selon étiquette",
+        "en": "Ingredients per label"
+      },
+      "ingredient_label_hint": "Resveratrol 250 mg with Red Wine Extract",
+      "full_ingredients": null,
+      "benefits": {
+        "ar": "لا توجد فائدة محددة معتمدة في هذا الكتالوج",
+        "fr": "Aucun bénéfice spécifique validé dans ce catalogue",
+        "en": "No specific benefit approved in this catalog"
+      },
+      "warnings": {
+        "ar": "تجب مراجعة التركيبة والتحذيرات قبل البيع",
+        "fr": "Vérifier la composition et les précautions avant vente",
+        "en": "Review formula and warnings before sale"
+      },
+      "source": {
+        "manufacturer_catalog": "https://www.solgar.com/solgar-products?format=jelly-beans",
+        "product_url": null,
+        "evidence_reference": "https://ods.od.nih.gov/factsheets/list-all/",
+        "verification": "catalog_listed"
+      },
+      "price_mad": null,
+      "stock": null,
+      "image_url": null,
+      "publication_status": "draft",
+      "requires_label_and_claim_review": true
+    },
+    {
+      "id": "VT-004",
+      "slug": "solgar-sfp-milk-thistle-herb-extract",
+      "brand": "Solgar",
+      "commercial_name": "SFP Milk Thistle Herb Extract",
+      "name": {
+        "ar": "مستخلص نباتي — SFP Milk Thistle Herb Extract",
+        "fr": "Extrait végétal — SFP Milk Thistle Herb Extract",
+        "en": "SFP Milk Thistle Herb Extract"
+      },
+      "category_id": "herbs",
+      "main_ingredient_group": {
+        "ar": "مستخلص نباتي",
+        "fr": "Extrait végétal",
+        "en": "Botanical extract"
+      },
+      "ingredient_label_hint": "SFP Milk Thistle Herb Extract",
+      "full_ingredients": null,
+      "benefits": {
+        "ar": "الأدلة السريرية محدودة أو متفاوتة",
+        "fr": "Les preuves cliniques sont limitées ou variables",
+        "en": "Clinical evidence is limited or mixed"
+      },
+      "warnings": {
+        "ar": "راجع مختصا مع الأدوية أو الحمل أو أمراض الكبد",
+        "fr": "Consulter en cas de médicaments, grossesse ou maladie hépatique",
+        "en": "Seek advice with medicines, pregnancy or liver disease"
+      },
+      "source": {
+        "manufacturer_catalog": "https://www.solgar.com/solgar-products?format=jelly-beans",
+        "product_url": null,
+        "evidence_reference": "https://ods.od.nih.gov/factsheets/list-all/",
+        "verification": "catalog_listed"
+      },
+      "price_mad": null,
+      "stock": null,
+      "image_url": null,
+      "publication_status": "draft",
+      "requires_label_and_claim_review": true
+    },
+    {
+      "id": "VT-005",
+      "slug": "solgar-dlpa-500-mg",
+      "brand": "Solgar",
+      "commercial_name": "DLPA 500 mg",
+      "name": {
+        "ar": "حمض أميني — DLPA 500 mg",
+        "fr": "Acide aminé — DLPA 500 mg",
+        "en": "DLPA 500 mg"
+      },
+      "category_id": "sports",
+      "main_ingredient_group": {
+        "ar": "حمض أميني",
+        "fr": "Acide aminé",
+        "en": "Amino acid"
+      },
+      "ingredient_label_hint": "DLPA 500 mg",
+      "full_ingredients": null,
+      "benefits": {
+        "ar": "يوفر مركبا مشاركا في وظائف الجسم؛ الفائدة الإضافية غير مؤكدة",
+        "fr": "Apporte un composé impliqué dans les fonctions corporelles; bénéfice supplémentaire incertain",
+        "en": "Provides a compound involved in body functions; supplemental benefit uncertain"
+      },
+      "warnings": {
+        "ar": "راجع مختصا عند استعمال الأدوية أو مرض الكلى",
+        "fr": "Consulter en cas de médicaments ou maladie rénale",
+        "en": "Seek advice with medicines or kidney disease"
+      },
+      "source": {
+        "manufacturer_catalog": "https://www.solgar.com/solgar-products?format=jelly-beans",
+        "product_url": null,
+        "evidence_reference": "https://ods.od.nih.gov/factsheets/list-all/",
+        "verification": "catalog_listed"
+      },
+      "price_mad": null,
+      "stock": null,
+      "image_url": null,
+      "publication_status": "draft",
+      "requires_label_and_claim_review": true
+    },
+    {
+      "id": "VT-006",
+      "slug": "solgar-calcium-600-with-vitamin-d3",
+      "brand": "Solgar",
+      "commercial_name": "Calcium 600 with Vitamin D3",
+      "name": {
+        "ar": "الكالسيوم — Calcium 600 with Vitamin D3",
+        "fr": "Calcium — Calcium 600 with Vitamin D3",
+        "en": "Calcium 600 with Vitamin D3"
+      },
+      "category_id": "minerals",
+      "main_ingredient_group": {
+        "ar": "الكالسيوم",
+        "fr": "Calcium",
+        "en": "Calcium"
+      },
+      "ingredient_label_hint": "Calcium 600 with Vitamin D3",
+      "full_ingredients": null,
+      "benefits": {
+        "ar": "يدعم العظام والأسنان",
+        "fr": "Soutient les os et les dents",
+        "en": "Supports bones and teeth"
+      },
+      "warnings": {
+        "ar": "قد يتداخل مع امتصاص بعض الأدوية",
+        "fr": "Peut interférer avec certains médicaments",
+        "en": "May interfere with absorption of some medicines"
+      },
+      "source": {
+        "manufacturer_catalog": "https://www.solgar.com/solgar-products?format=jelly-beans",
+        "product_url": null,
+        "evidence_reference": "https://ods.od.nih.gov/factsheets/list-all/",
+        "verification": "catalog_listed"
+      },
+      "price_mad": null,
+      "stock": null,
+      "image_url": null,
+      "publication_status": "draft",
+      "requires_label_and_claim_review": true
+    },
+    {
+      "id": "VT-007",
+      "slug": "solgar-potassium-magnesium-aspartate",
+      "brand": "Solgar",
+      "commercial_name": "Potassium Magnesium Aspartate",
+      "name": {
+        "ar": "المغنيسيوم — Potassium Magnesium Aspartate",
+        "fr": "Magnésium — Potassium Magnesium Aspartate",
+        "en": "Potassium Magnesium Aspartate"
+      },
+      "category_id": "minerals",
+      "main_ingredient_group": {
+        "ar": "المغنيسيوم",
+        "fr": "Magnésium",
+        "en": "Magnesium"
+      },
+      "ingredient_label_hint": "Potassium Magnesium Aspartate",
+      "full_ingredients": null,
+      "benefits": {
+        "ar": "يدعم وظائف العضلات والأعصاب",
+        "fr": "Soutient les muscles et les nerfs",
+        "en": "Supports muscle and nerve function"
+      },
+      "warnings": {
+        "ar": "الحذر مع مرض الكلى؛ قد يسبب الإسهال",
+        "fr": "Prudence en cas de maladie rénale; diarrhée possible",
+        "en": "Caution with kidney disease; may cause diarrhea"
+      },
+      "source": {
+        "manufacturer_catalog": "https://www.solgar.com/solgar-products?format=jelly-beans",
+        "product_url": null,
+        "evidence_reference": "https://ods.od.nih.gov/factsheets/list-all/",
+        "verification": "catalog_listed"
+      },
+      "price_mad": null,
+      "stock": null,
+      "image_url": null,
+      "publication_status": "draft",
+      "requires_label_and_claim_review": true
+    },
+    {
+      "id": "VT-008",
+      "slug": "solgar-sfp-herbal-female-complex",
+      "brand": "Solgar",
+      "commercial_name": "SFP Herbal Female Complex",
+      "name": {
+        "ar": "مستخلص نباتي — SFP Herbal Female Complex",
+        "fr": "Extrait végétal — SFP Herbal Female Complex",
+        "en": "SFP Herbal Female Complex"
+      },
+      "category_id": "herbs",
+      "main_ingredient_group": {
+        "ar": "مستخلص نباتي",
+        "fr": "Extrait végétal",
+        "en": "Botanical extract"
+      },
+      "ingredient_label_hint": "SFP Herbal Female Complex",
+      "full_ingredients": null,
+      "benefits": {
+        "ar": "الأدلة السريرية محدودة أو متفاوتة",
+        "fr": "Les preuves cliniques sont limitées ou variables",
+        "en": "Clinical evidence is limited or mixed"
+      },
+      "warnings": {
+        "ar": "راجع مختصا مع الأدوية أو الحمل أو أمراض الكبد",
+        "fr": "Consulter en cas de médicaments, grossesse ou maladie hépatique",
+        "en": "Seek advice with medicines, pregnancy or liver disease"
+      },
+      "source": {
+        "manufacturer_catalog": "https://www.solgar.com/solgar-products?format=jelly-beans",
+        "product_url": null,
+        "evidence_reference": "https://ods.od.nih.gov/factsheets/list-all/",
+        "verification": "catalog_listed"
+      },
+      "price_mad": null,
+      "stock": null,
+      "image_url": null,
+      "publication_status": "draft",
+      "requires_label_and_claim_review": true
+    },
+    {
+      "id": "VT-009",
+      "slug": "solgar-megasorb-coq-10-400-mg",
+      "brand": "Solgar",
+      "commercial_name": "Megasorb CoQ-10 400 mg",
+      "name": {
+        "ar": "مكونات حسب الملصق — Megasorb CoQ-10 400 mg",
+        "fr": "Ingrédients selon étiquette — Megasorb CoQ-10 400 mg",
+        "en": "Megasorb CoQ-10 400 mg"
+      },
+      "category_id": "wellness",
+      "main_ingredient_group": {
+        "ar": "مكونات حسب الملصق",
+        "fr": "Ingrédients selon étiquette",
+        "en": "Ingredients per label"
+      },
+      "ingredient_label_hint": "Megasorb CoQ-10 400 mg",
+      "full_ingredients": null,
+      "benefits": {
+        "ar": "لا توجد فائدة محددة معتمدة في هذا الكتالوج",
+        "fr": "Aucun bénéfice spécifique validé dans ce catalogue",
+        "en": "No specific benefit approved in this catalog"
+      },
+      "warnings": {
+        "ar": "تجب مراجعة التركيبة والتحذيرات قبل البيع",
+        "fr": "Vérifier la composition et les précautions avant vente",
+        "en": "Review formula and warnings before sale"
+      },
+      "source": {
+        "manufacturer_catalog": "https://www.solgar.com/solgar-products?format=jelly-beans",
+        "product_url": null,
+        "evidence_reference": "https://ods.od.nih.gov/factsheets/list-all/",
+        "verification": "catalog_listed"
+      },
+      "price_mad": null,
+      "stock": null,
+      "image_url": null,
+      "publication_status": "draft",
+      "requires_label_and_claim_review": true
+    },
+    {
+      "id": "VT-010",
+      "slug": "solgar-prostate-support",
+      "brand": "Solgar",
+      "commercial_name": "Prostate Support",
+      "name": {
+        "ar": "مستخلص نباتي — Prostate Support",
+        "fr": "Extrait végétal — Prostate Support",
+        "en": "Prostate Support"
+      },
+      "category_id": "herbs",
+      "main_ingredient_group": {
+        "ar": "مستخلص نباتي",
+        "fr": "Extrait végétal",
+        "en": "Botanical extract"
+      },
+      "ingredient_label_hint": "Prostate Support",
+      "full_ingredients": null,
+      "benefits": {
+        "ar": "الأدلة السريرية محدودة أو متفاوتة",
+        "fr": "Les preuves cliniques sont limitées ou variables",
+        "en": "Clinical evidence is limited or mixed"
+      },
+      "warnings": {
+        "ar": "راجع مختصا مع الأدوية أو الحمل أو أمراض الكبد",
+        "fr": "Consulter en cas de médicaments, grossesse ou maladie hépatique",
+        "en": "Seek advice with medicines, pregnancy or liver disease"
+      },
+      "source": {
+        "manufacturer_catalog": "https://www.solgar.com/solgar-products?format=jelly-beans",
+        "product_url": null,
+        "evidence_reference": "https://ods.od.nih.gov/factsheets/list-all/",
+        "verification": "catalog_listed"
+      },
+      "price_mad": null,
+      "stock": null,
+      "image_url": null,
+      "publication_status": "draft",
+      "requires_label_and_claim_review": true
+    },
+    {
+      "id": "VT-011",
+      "slug": "solgar-lutein-carotenoid-complex",
+      "brand": "Solgar",
+      "commercial_name": "Lutein Carotenoid Complex",
+      "name": {
+        "ar": "مكونات حسب الملصق — Lutein Carotenoid Complex",
+        "fr": "Ingrédients selon étiquette — Lutein Carotenoid Complex",
+        "en": "Lutein Carotenoid Complex"
+      },
+      "category_id": "wellness",
+      "main_ingredient_group": {
+        "ar": "مكونات حسب الملصق",
+        "fr": "Ingrédients selon étiquette",
+        "en": "Ingredients per label"
+      },
+      "ingredient_label_hint": "Lutein Carotenoid Complex",
+      "full_ingredients": null,
+      "benefits": {
+        "ar": "لا توجد فائدة محددة معتمدة في هذا الكتالوج",
+        "fr": "Aucun bénéfice spécifique validé dans ce catalogue",
+        "en": "No specific benefit approved in this catalog"
+      },
+      "warnings": {
+        "ar": "تجب مراجعة التركيبة والتحذيرات قبل البيع",
+        "fr": "Vérifier la composition et les précautions avant vente",
+        "en": "Review formula and warnings before sale"
+      },
+      "source": {
+        "manufacturer_catalog": "https://www.solgar.com/solgar-products?format=jelly-beans",
+        "product_url": null,
+        "evidence_reference": "https://ods.od.nih.gov/factsheets/list-all/",
+        "verification": "catalog_listed"
+      },
+      "price_mad": null,
+      "stock": null,
+      "image_url": null,
+      "publication_status": "draft",
+      "requires_label_and_claim_review": true
+    },
+    {
+      "id": "VT-012",
+      "slug": "solgar-calcium-magnesium-plus-boron",
+      "brand": "Solgar",
+      "commercial_name": "Calcium Magnesium Plus Boron",
+      "name": {
+        "ar": "الكالسيوم — Calcium Magnesium Plus Boron",
+        "fr": "Calcium — Calcium Magnesium Plus Boron",
+        "en": "Calcium Magnesium Plus Boron"
+      },
+      "category_id": "minerals",
+      "main_ingredient_group": {
+        "ar": "الكالسيوم",
+        "fr": "Calcium",
+        "en": "Calcium"
+      },
+      "ingredient_label_hint": "Calcium Magnesium Plus Boron",
+      "full_ingredients": null,
+      "benefits": {
+        "ar": "يدعم العظام والأسنان",
+        "fr": "Soutient les os et les dents",
+        "en": "Supports bones and teeth"
+      },
+      "warnings": {
+        "ar": "قد يتداخل مع امتصاص بعض الأدوية",
+        "fr": "Peut interférer avec certains médicaments",
+        "en": "May interfere with absorption of some medicines"
+      },
+      "source": {
+        "manufacturer_catalog": "https://www.solgar.com/solgar-products?format=jelly-beans",
+        "product_url": null,
+        "evidence_reference": "https://ods.od.nih.gov/factsheets/list-all/",
+        "verification": "catalog_listed"
+      },
+      "price_mad": null,
+      "stock": null,
+      "image_url": null,
+      "publication_status": "draft",
+      "requires_label_and_claim_review": true
+    },
+    {
+      "id": "VT-013",
+      "slug": "solgar-non-gmo-super-concentrated-isoflavones",
+      "brand": "Solgar",
+      "commercial_name": "Non-GMO Super Concentrated Isoflavones",
+      "name": {
+        "ar": "مستخلص نباتي — Non-GMO Super Concentrated Isoflavones",
+        "fr": "Extrait végétal — Non-GMO Super Concentrated Isoflavones",
+        "en": "Non-GMO Super Concentrated Isoflavones"
+      },
+      "category_id": "herbs",
+      "main_ingredient_group": {
+        "ar": "مستخلص نباتي",
+        "fr": "Extrait végétal",
+        "en": "Botanical extract"
+      },
+      "ingredient_label_hint": "Non-GMO Super Concentrated Isoflavones",
+      "full_ingredients": null,
+      "benefits": {
+        "ar": "الأدلة السريرية محدودة أو متفاوتة",
+        "fr": "Les preuves cliniques sont limitées ou variables",
+        "en": "Clinical evidence is limited or mixed"
+      },
+      "warnings": {
+        "ar": "راجع مختصا مع الأدوية أو الحمل أو أمراض الكبد",
+        "fr": "Consulter en cas de médicaments, grossesse ou maladie hépatique",
+        "en": "Seek advice with medicines, pregnancy or liver disease"
+      },
+      "source": {
+        "manufacturer_catalog": "https://www.solgar.com/solgar-products?format=jelly-beans",
+        "product_url": null,
+        "evidence_reference": "https://ods.od.nih.gov/factsheets/list-all/",
+        "verification": "catalog_listed"
+      },
+      "price_mad": null,
+      "stock": null,
+      "image_url": null,
+      "publication_status": "draft",
+      "requires_label_and_claim_review": true
+    },
+    {
+      "id": "VT-014",
+      "slug": "solgar-citrus-bioflavonoid-complex-1000-mg",
+      "brand": "Solgar",
+      "commercial_name": "Citrus Bioflavonoid Complex 1000 mg",
+      "name": {
+        "ar": "مكونات حسب الملصق — Citrus Bioflavonoid Complex 1000 mg",
+        "fr": "Ingrédients selon étiquette — Citrus Bioflavonoid Complex 1000 mg",
+        "en": "Citrus Bioflavonoid Complex 1000 mg"
+      },
+      "category_id": "wellness",
+      "main_ingredient_group": {
+        "ar": "مكونات حسب الملصق",
+        "fr": "Ingrédients selon étiquette",
+        "en": "Ingredients per label"
+      },
+      "ingredient_label_hint": "Citrus Bioflavonoid Complex 1000 mg",
+      "full_ingredients": null,
+      "benefits": {
+        "ar": "لا توجد فائدة محددة معتمدة في هذا الكتالوج",
+        "fr": "Aucun bénéfice spécifique validé dans ce catalogue",
+        "en": "No specific benefit approved in this catalog"
+      },
+      "warnings": {
+        "ar": "تجب مراجعة التركيبة والتحذيرات قبل البيع",
+        "fr": "Vérifier la composition et les précautions avant vente",
+        "en": "Review formula and warnings before sale"
+      },
+      "source": {
+        "manufacturer_catalog": "https://www.solgar.com/solgar-products?format=jelly-beans",
+        "product_url": null,
+        "evidence_reference": "https://ods.od.nih.gov/factsheets/list-all/",
+        "verification": "catalog_listed"
+      },
+      "price_mad": null,
+      "stock": null,
+      "image_url": null,
+      "publication_status": "draft",
+      "requires_label_and_claim_review": true
+    },
+    {
+      "id": "VT-015",
+      "slug": "solgar-advanced-acidophilus",
+      "brand": "Solgar",
+      "commercial_name": "Advanced Acidophilus",
+      "name": {
+        "ar": "بكتيريا نافعة — Advanced Acidophilus",
+        "fr": "Probiotiques — Advanced Acidophilus",
+        "en": "Advanced Acidophilus"
+      },
+      "category_id": "digestion",
+      "main_ingredient_group": {
+        "ar": "بكتيريا نافعة",
+        "fr": "Probiotiques",
+        "en": "Probiotics"
+      },
+      "ingredient_label_hint": "Advanced Acidophilus",
+      "full_ingredients": null,
+      "benefits": {
+        "ar": "الفائدة الهضمية تعتمد على السلالة",
+        "fr": "Les effets digestifs dépendent des souches",
+        "en": "Digestive benefits depend on strain"
+      },
+      "warnings": {
+        "ar": "الحذر عند ضعف المناعة الشديد",
+        "fr": "Prudence en cas d’immunodépression sévère",
+        "en": "Caution with severe immunosuppression"
+      },
+      "source": {
+        "manufacturer_catalog": "https://www.solgar.com/solgar-products?format=jelly-beans",
+        "product_url": null,
+        "evidence_reference": "https://ods.od.nih.gov/factsheets/list-all/",
+        "verification": "catalog_listed"
+      },
+      "price_mad": null,
+      "stock": null,
+      "image_url": null,
+      "publication_status": "draft",
+      "requires_label_and_claim_review": true
+    },
+    {
+      "id": "VT-016",
+      "slug": "solgar-extra-strength-glucosamine-chondroitin-complex",
+      "brand": "Solgar",
+      "commercial_name": "Extra Strength Glucosamine Chondroitin Complex",
+      "name": {
+        "ar": "مكونات دعم المفاصل — Extra Strength Glucosamine Chondroitin Complex",
+        "fr": "Ingrédients articulaires — Extra Strength Glucosamine Chondroitin Complex",
+        "en": "Extra Strength Glucosamine Chondroitin Complex"
+      },
+      "category_id": "joints",
+      "main_ingredient_group": {
+        "ar": "مكونات دعم المفاصل",
+        "fr": "Ingrédients articulaires",
+        "en": "Joint support ingredients"
+      },
+      "ingredient_label_hint": "Extra Strength Glucosamine Chondroitin Complex",
+      "full_ingredients": null,
+      "benefits": {
+        "ar": "الأدلة على تخفيف أعراض المفاصل متفاوتة",
+        "fr": "Les preuves concernant les symptômes articulaires sont variables",
+        "en": "Evidence for joint symptom relief is mixed"
+      },
+      "warnings": {
+        "ar": "تحقق من الحساسية والتداخل مع الوارفارين",
+        "fr": "Vérifier allergies et interaction avec la warfarine",
+        "en": "Check allergies and warfarin interaction"
+      },
+      "source": {
+        "manufacturer_catalog": "https://www.solgar.com/solgar-products?format=jelly-beans",
+        "product_url": null,
+        "evidence_reference": "https://ods.od.nih.gov/factsheets/list-all/",
+        "verification": "catalog_listed"
+      },
+      "price_mad": null,
+      "stock": null,
+      "image_url": null,
+      "publication_status": "draft",
+      "requires_label_and_claim_review": true
+    },
+    {
+      "id": "VT-017",
+      "slug": "solgar-omega-3-vegetarian-dha-200-mg",
+      "brand": "Solgar",
+      "commercial_name": "Omega-3 Vegetarian DHA 200 mg",
+      "name": {
+        "ar": "أحماض أوميغا الدهنية — Omega-3 Vegetarian DHA 200 mg",
+        "fr": "Acides gras oméga — Omega-3 Vegetarian DHA 200 mg",
+        "en": "Omega-3 Vegetarian DHA 200 mg"
+      },
+      "category_id": "heart",
+      "main_ingredient_group": {
+        "ar": "أحماض أوميغا الدهنية",
+        "fr": "Acides gras oméga",
+        "en": "Omega fatty acids"
+      },
+      "ingredient_label_hint": "Omega-3 Vegetarian DHA 200 mg",
+      "full_ingredients": null,
+      "benefits": {
+        "ar": "توفر أحماضا دهنية غذائية",
+        "fr": "Apportent des acides gras alimentaires",
+        "en": "Provide dietary fatty acids"
+      },
+      "warnings": {
+        "ar": "راجع الطبيب مع مضادات التخثر والجرعات العالية",
+        "fr": "Avis médical avec anticoagulants et fortes doses",
+        "en": "Seek advice with anticoagulants and high doses"
+      },
+      "source": {
+        "manufacturer_catalog": "https://www.solgar.com/solgar-products?format=jelly-beans",
+        "product_url": null,
+        "evidence_reference": "https://ods.od.nih.gov/factsheets/list-all/",
+        "verification": "catalog_listed"
+      },
+      "price_mad": null,
+      "stock": null,
+      "image_url": null,
+      "publication_status": "draft",
+      "requires_label_and_claim_review": true
+    },
+    {
+      "id": "VT-018",
+      "slug": "solgar-chromium-picolinate-200-mcg",
+      "brand": "Solgar",
+      "commercial_name": "Chromium Picolinate 200 mcg",
+      "name": {
+        "ar": "مكونات حسب الملصق — Chromium Picolinate 200 mcg",
+        "fr": "Ingrédients selon étiquette — Chromium Picolinate 200 mcg",
+        "en": "Chromium Picolinate 200 mcg"
+      },
+      "category_id": "wellness",
+      "main_ingredient_group": {
+        "ar": "مكونات حسب الملصق",
+        "fr": "Ingrédients selon étiquette",
+        "en": "Ingredients per label"
+      },
+      "ingredient_label_hint": "Chromium Picolinate 200 mcg",
+      "full_ingredients": null,
+      "benefits": {
+        "ar": "لا توجد فائدة محددة معتمدة في هذا الكتالوج",
+        "fr": "Aucun bénéfice spécifique validé dans ce catalogue",
+        "en": "No specific benefit approved in this catalog"
+      },
+      "warnings": {
+        "ar": "تجب مراجعة التركيبة والتحذيرات قبل البيع",
+        "fr": "Vérifier la composition et les précautions avant vente",
+        "en": "Review formula and warnings before sale"
+      },
+      "source": {
+        "manufacturer_catalog": "https://www.solgar.com/solgar-products?format=jelly-beans",
+        "product_url": null,
+        "evidence_reference": "https://ods.od.nih.gov/factsheets/list-all/",
+        "verification": "catalog_listed"
+      },
+      "price_mad": null,
+      "stock": null,
+      "image_url": null,
+      "publication_status": "draft",
+      "requires_label_and_claim_review": true
+    },
+    {
+      "id": "VT-019",
+      "slug": "solgar-vitamins-only",
+      "brand": "Solgar",
+      "commercial_name": "Vitamins Only",
+      "name": {
+        "ar": "فيتامينات متعددة — Vitamins Only",
+        "fr": "Multivitamines — Vitamins Only",
+        "en": "Vitamins Only"
+      },
+      "category_id": "vitamins",
+      "main_ingredient_group": {
+        "ar": "فيتامينات متعددة",
+        "fr": "Multivitamines",
+        "en": "Multivitamins"
+      },
+      "ingredient_label_hint": "Vitamins Only",
+      "full_ingredients": null,
+      "benefits": {
+        "ar": "تساعد في سد بعض الفجوات الغذائية",
+        "fr": "Aident à combler certains apports insuffisants",
+        "en": "May help fill nutrient gaps"
+      },
+      "warnings": {
+        "ar": "تجنب تكرار المكونات مع مكملات أخرى",
+        "fr": "Éviter les doublons avec d’autres compléments",
+        "en": "Avoid duplicating nutrients with other supplements"
+      },
+      "source": {
+        "manufacturer_catalog": "https://www.solgar.com/solgar-products?format=jelly-beans",
+        "product_url": null,
+        "evidence_reference": "https://ods.od.nih.gov/factsheets/list-all/",
+        "verification": "catalog_listed"
+      },
+      "price_mad": null,
+      "stock": null,
+      "image_url": null,
+      "publication_status": "draft",
+      "requires_label_and_claim_review": true
+    },
+    {
+      "id": "VT-020",
+      "slug": "solgar-vitamin-c-1500-mg-with-rose-hips",
+      "brand": "Solgar",
+      "commercial_name": "Vitamin C 1500 mg with Rose Hips",
+      "name": {
+        "ar": "فيتامين ج — Vitamin C 1500 mg with Rose Hips",
+        "fr": "Vitamine C — Vitamin C 1500 mg with Rose Hips",
+        "en": "Vitamin C 1500 mg with Rose Hips"
+      },
+      "category_id": "vitamins",
+      "main_ingredient_group": {
+        "ar": "فيتامين ج",
+        "fr": "Vitamine C",
+        "en": "Vitamin C"
+      },
+      "ingredient_label_hint": "Vitamin C 1500 mg with Rose Hips",
+      "full_ingredients": null,
+      "benefits": {
+        "ar": "يدعم تكوين الكولاجين والمناعة",
+        "fr": "Contribue à la formation du collagène et à l’immunité",
+        "en": "Supports collagen formation and immune function"
+      },
+      "warnings": {
+        "ar": "الجرعات العالية قد تسبب اضطرابات هضمية؛ الحذر مع حصى الكلى",
+        "fr": "Les doses élevées peuvent causer des troubles digestifs; prudence en cas de calculs rénaux",
+        "en": "High doses may cause digestive upset; caution with kidney stones"
+      },
+      "source": {
+        "manufacturer_catalog": "https://www.solgar.com/solgar-products?format=jelly-beans",
+        "product_url": null,
+        "evidence_reference": "https://ods.od.nih.gov/factsheets/list-all/",
+        "verification": "catalog_listed"
+      },
+      "price_mad": null,
+      "stock": null,
+      "image_url": null,
+      "publication_status": "draft",
+      "requires_label_and_claim_review": true
+    },
+    {
+      "id": "VT-021",
+      "slug": "solgar-psyllium-husks-fiber-500-mg",
+      "brand": "Solgar",
+      "commercial_name": "Psyllium Husks Fiber 500 mg",
+      "name": {
+        "ar": "ألياف غذائية — Psyllium Husks Fiber 500 mg",
+        "fr": "Fibres alimentaires — Psyllium Husks Fiber 500 mg",
+        "en": "Psyllium Husks Fiber 500 mg"
+      },
+      "category_id": "digestion",
+      "main_ingredient_group": {
+        "ar": "ألياف غذائية",
+        "fr": "Fibres alimentaires",
+        "en": "Dietary fiber"
+      },
+      "ingredient_label_hint": "Psyllium Husks Fiber 500 mg",
+      "full_ingredients": null,
+      "benefits": {
+        "ar": "قد تدعم انتظام الإخراج",
+        "fr": "Peuvent favoriser le transit",
+        "en": "May support bowel regularity"
+      },
+      "warnings": {
+        "ar": "تناول مع ماء كاف وافصل عن الأدوية",
+        "fr": "Prendre avec assez d’eau et espacer des médicaments",
+        "en": "Take with adequate water and separate from medicines"
+      },
+      "source": {
+        "manufacturer_catalog": "https://www.solgar.com/solgar-products?format=jelly-beans",
+        "product_url": null,
+        "evidence_reference": "https://ods.od.nih.gov/factsheets/list-all/",
+        "verification": "catalog_listed"
+      },
+      "price_mad": null,
+      "stock": null,
+      "image_url": null,
+      "publication_status": "draft",
+      "requires_label_and_claim_review": true
+    },
+    {
+      "id": "VT-022",
+      "slug": "solgar-glucosamine-msm-complex-shellfish-free",
+      "brand": "Solgar",
+      "commercial_name": "Glucosamine MSM Complex Shellfish-Free",
+      "name": {
+        "ar": "مكونات دعم المفاصل — Glucosamine MSM Complex Shellfish-Free",
+        "fr": "Ingrédients articulaires — Glucosamine MSM Complex Shellfish-Free",
+        "en": "Glucosamine MSM Complex Shellfish-Free"
+      },
+      "category_id": "joints",
+      "main_ingredient_group": {
+        "ar": "مكونات دعم المفاصل",
+        "fr": "Ingrédients articulaires",
+        "en": "Joint support ingredients"
+      },
+      "ingredient_label_hint": "Glucosamine MSM Complex Shellfish-Free",
+      "full_ingredients": null,
+      "benefits": {
+        "ar": "الأدلة على تخفيف أعراض المفاصل متفاوتة",
+        "fr": "Les preuves concernant les symptômes articulaires sont variables",
+        "en": "Evidence for joint symptom relief is mixed"
+      },
+      "warnings": {
+        "ar": "تحقق من الحساسية والتداخل مع الوارفارين",
+        "fr": "Vérifier allergies et interaction avec la warfarine",
+        "en": "Check allergies and warfarin interaction"
+      },
+      "source": {
+        "manufacturer_catalog": "https://www.solgar.com/solgar-products?format=jelly-beans",
+        "product_url": null,
+        "evidence_reference": "https://ods.od.nih.gov/factsheets/list-all/",
+        "verification": "catalog_listed"
+      },
+      "price_mad": null,
+      "stock": null,
+      "image_url": null,
+      "publication_status": "draft",
+      "requires_label_and_claim_review": true
+    },
+    {
+      "id": "VT-023",
+      "slug": "solgar-dry-vitamin-e-with-yeast-free-selenium",
+      "brand": "Solgar",
+      "commercial_name": "Dry Vitamin E with Yeast-Free Selenium",
+      "name": {
+        "ar": "فيتامين هـ — Dry Vitamin E with Yeast-Free Selenium",
+        "fr": "Vitamine E — Dry Vitamin E with Yeast-Free Selenium",
+        "en": "Dry Vitamin E with Yeast-Free Selenium"
+      },
+      "category_id": "vitamins",
+      "main_ingredient_group": {
+        "ar": "فيتامين هـ",
+        "fr": "Vitamine E",
+        "en": "Vitamin E"
+      },
+      "ingredient_label_hint": "Dry Vitamin E with Yeast-Free Selenium",
+      "full_ingredients": null,
+      "benefits": {
+        "ar": "يساهم في حماية الخلايا من الأكسدة",
+        "fr": "Contribue à la protection antioxydante",
+        "en": "Supports antioxidant protection"
+      },
+      "warnings": {
+        "ar": "الجرعات العالية قد تزيد خطر النزيف",
+        "fr": "Les fortes doses peuvent augmenter le risque de saignement",
+        "en": "High doses may increase bleeding risk"
+      },
+      "source": {
+        "manufacturer_catalog": "https://www.solgar.com/solgar-products?format=jelly-beans",
+        "product_url": null,
+        "evidence_reference": "https://ods.od.nih.gov/factsheets/list-all/",
+        "verification": "catalog_listed"
+      },
+      "price_mad": null,
+      "stock": null,
+      "image_url": null,
+      "publication_status": "draft",
+      "requires_label_and_claim_review": true
+    },
+    {
+      "id": "VT-024",
+      "slug": "solgar-b-complex-100",
+      "brand": "Solgar",
+      "commercial_name": "B-Complex 100",
+      "name": {
+        "ar": "فيتامينات ب — B-Complex 100",
+        "fr": "Vitamines B — B-Complex 100",
+        "en": "B-Complex 100"
+      },
+      "category_id": "vitamins",
+      "main_ingredient_group": {
+        "ar": "فيتامينات ب",
+        "fr": "Vitamines B",
+        "en": "B vitamins"
+      },
+      "ingredient_label_hint": "B-Complex 100",
+      "full_ingredients": null,
+      "benefits": {
+        "ar": "تساهم في استقلاب الطاقة",
+        "fr": "Contribuent au métabolisme énergétique",
+        "en": "Support energy metabolism"
+      },
+      "warnings": {
+        "ar": "الإفراط المزمن في ب6 قد يضر الأعصاب",
+        "fr": "Un excès chronique de B6 peut léser les nerfs",
+        "en": "Chronic excess B6 may damage nerves"
+      },
+      "source": {
+        "manufacturer_catalog": "https://www.solgar.com/solgar-products?format=jelly-beans",
+        "product_url": null,
+        "evidence_reference": "https://ods.od.nih.gov/factsheets/list-all/",
+        "verification": "catalog_listed"
+      },
+      "price_mad": null,
+      "stock": null,
+      "image_url": null,
+      "publication_status": "draft",
+      "requires_label_and_claim_review": true
+    },
+    {
+      "id": "VT-025",
+      "slug": "solgar-herbal-water-pill",
+      "brand": "Solgar",
+      "commercial_name": "Herbal Water Pill",
+      "name": {
+        "ar": "مستخلص نباتي — Herbal Water Pill",
+        "fr": "Extrait végétal — Herbal Water Pill",
+        "en": "Herbal Water Pill"
+      },
+      "category_id": "herbs",
+      "main_ingredient_group": {
+        "ar": "مستخلص نباتي",
+        "fr": "Extrait végétal",
+        "en": "Botanical extract"
+      },
+      "ingredient_label_hint": "Herbal Water Pill",
+      "full_ingredients": null,
+      "benefits": {
+        "ar": "الأدلة السريرية محدودة أو متفاوتة",
+        "fr": "Les preuves cliniques sont limitées ou variables",
+        "en": "Clinical evidence is limited or mixed"
+      },
+      "warnings": {
+        "ar": "راجع مختصا مع الأدوية أو الحمل أو أمراض الكبد",
+        "fr": "Consulter en cas de médicaments, grossesse ou maladie hépatique",
+        "en": "Seek advice with medicines, pregnancy or liver disease"
+      },
+      "source": {
+        "manufacturer_catalog": "https://www.solgar.com/solgar-products?format=jelly-beans",
+        "product_url": null,
+        "evidence_reference": "https://ods.od.nih.gov/factsheets/list-all/",
+        "verification": "catalog_listed"
+      },
+      "price_mad": null,
+      "stock": null,
+      "image_url": null,
+      "publication_status": "draft",
+      "requires_label_and_claim_review": true
+    },
+    {
+      "id": "VT-026",
+      "slug": "solgar-chewable-calcium-500-mg",
+      "brand": "Solgar",
+      "commercial_name": "Chewable Calcium 500 mg",
+      "name": {
+        "ar": "الكالسيوم — Chewable Calcium 500 mg",
+        "fr": "Calcium — Chewable Calcium 500 mg",
+        "en": "Chewable Calcium 500 mg"
+      },
+      "category_id": "minerals",
+      "main_ingredient_group": {
+        "ar": "الكالسيوم",
+        "fr": "Calcium",
+        "en": "Calcium"
+      },
+      "ingredient_label_hint": "Chewable Calcium 500 mg",
+      "full_ingredients": null,
+      "benefits": {
+        "ar": "يدعم العظام والأسنان",
+        "fr": "Soutient les os et les dents",
+        "en": "Supports bones and teeth"
+      },
+      "warnings": {
+        "ar": "قد يتداخل مع امتصاص بعض الأدوية",
+        "fr": "Peut interférer avec certains médicaments",
+        "en": "May interfere with absorption of some medicines"
+      },
+      "source": {
+        "manufacturer_catalog": "https://www.solgar.com/solgar-products?format=jelly-beans",
+        "product_url": null,
+        "evidence_reference": "https://ods.od.nih.gov/factsheets/list-all/",
+        "verification": "catalog_listed"
+      },
+      "price_mad": null,
+      "stock": null,
+      "image_url": null,
+      "publication_status": "draft",
+      "requires_label_and_claim_review": true
+    },
+    {
+      "id": "VT-027",
+      "slug": "solgar-liquid-vitamin-e",
+      "brand": "Solgar",
+      "commercial_name": "Liquid Vitamin E",
+      "name": {
+        "ar": "فيتامين هـ — Liquid Vitamin E",
+        "fr": "Vitamine E — Liquid Vitamin E",
+        "en": "Liquid Vitamin E"
+      },
+      "category_id": "vitamins",
+      "main_ingredient_group": {
+        "ar": "فيتامين هـ",
+        "fr": "Vitamine E",
+        "en": "Vitamin E"
+      },
+      "ingredient_label_hint": "Liquid Vitamin E",
+      "full_ingredients": null,
+      "benefits": {
+        "ar": "يساهم في حماية الخلايا من الأكسدة",
+        "fr": "Contribue à la protection antioxydante",
+        "en": "Supports antioxidant protection"
+      },
+      "warnings": {
+        "ar": "الجرعات العالية قد تزيد خطر النزيف",
+        "fr": "Les fortes doses peuvent augmenter le risque de saignement",
+        "en": "High doses may increase bleeding risk"
+      },
+      "source": {
+        "manufacturer_catalog": "https://www.solgar.com/solgar-products?format=jelly-beans",
+        "product_url": null,
+        "evidence_reference": "https://ods.od.nih.gov/factsheets/list-all/",
+        "verification": "catalog_listed"
+      },
+      "price_mad": null,
+      "stock": null,
+      "image_url": null,
+      "publication_status": "draft",
+      "requires_label_and_claim_review": true
+    },
+    {
+      "id": "VT-028",
+      "slug": "solgar-bcaa-plus",
+      "brand": "Solgar",
+      "commercial_name": "BCAA Plus",
+      "name": {
+        "ar": "حمض أميني — BCAA Plus",
+        "fr": "Acide aminé — BCAA Plus",
+        "en": "BCAA Plus"
+      },
+      "category_id": "sports",
+      "main_ingredient_group": {
+        "ar": "حمض أميني",
+        "fr": "Acide aminé",
+        "en": "Amino acid"
+      },
+      "ingredient_label_hint": "BCAA Plus",
+      "full_ingredients": null,
+      "benefits": {
+        "ar": "يوفر مركبا مشاركا في وظائف الجسم؛ الفائدة الإضافية غير مؤكدة",
+        "fr": "Apporte un composé impliqué dans les fonctions corporelles; bénéfice supplémentaire incertain",
+        "en": "Provides a compound involved in body functions; supplemental benefit uncertain"
+      },
+      "warnings": {
+        "ar": "راجع مختصا عند استعمال الأدوية أو مرض الكلى",
+        "fr": "Consulter en cas de médicaments ou maladie rénale",
+        "en": "Seek advice with medicines or kidney disease"
+      },
+      "source": {
+        "manufacturer_catalog": "https://www.solgar.com/solgar-products?format=jelly-beans",
+        "product_url": null,
+        "evidence_reference": "https://ods.od.nih.gov/factsheets/list-all/",
+        "verification": "catalog_listed"
+      },
+      "price_mad": null,
+      "stock": null,
+      "image_url": null,
+      "publication_status": "draft",
+      "requires_label_and_claim_review": true
+    },
+    {
+      "id": "VT-029",
+      "slug": "solgar-l-carnitine-1500-mg-liquid",
+      "brand": "Solgar",
+      "commercial_name": "L-Carnitine 1500 mg Liquid",
+      "name": {
+        "ar": "حمض أميني — L-Carnitine 1500 mg Liquid",
+        "fr": "Acide aminé — L-Carnitine 1500 mg Liquid",
+        "en": "L-Carnitine 1500 mg Liquid"
+      },
+      "category_id": "sports",
+      "main_ingredient_group": {
+        "ar": "حمض أميني",
+        "fr": "Acide aminé",
+        "en": "Amino acid"
+      },
+      "ingredient_label_hint": "L-Carnitine 1500 mg Liquid",
+      "full_ingredients": null,
+      "benefits": {
+        "ar": "يوفر مركبا مشاركا في وظائف الجسم؛ الفائدة الإضافية غير مؤكدة",
+        "fr": "Apporte un composé impliqué dans les fonctions corporelles; bénéfice supplémentaire incertain",
+        "en": "Provides a compound involved in body functions; supplemental benefit uncertain"
+      },
+      "warnings": {
+        "ar": "راجع مختصا عند استعمال الأدوية أو مرض الكلى",
+        "fr": "Consulter en cas de médicaments ou maladie rénale",
+        "en": "Seek advice with medicines or kidney disease"
+      },
+      "source": {
+        "manufacturer_catalog": "https://www.solgar.com/solgar-products?format=jelly-beans",
+        "product_url": null,
+        "evidence_reference": "https://ods.od.nih.gov/factsheets/list-all/",
+        "verification": "catalog_listed"
+      },
+      "price_mad": null,
+      "stock": null,
+      "image_url": null,
+      "publication_status": "draft",
+      "requires_label_and_claim_review": true
+    },
+    {
+      "id": "VT-030",
+      "slug": "solgar-choline-350-mg",
+      "brand": "Solgar",
+      "commercial_name": "Choline 350 mg",
+      "name": {
+        "ar": "مكونات حسب الملصق — Choline 350 mg",
+        "fr": "Ingrédients selon étiquette — Choline 350 mg",
+        "en": "Choline 350 mg"
+      },
+      "category_id": "wellness",
+      "main_ingredient_group": {
+        "ar": "مكونات حسب الملصق",
+        "fr": "Ingrédients selon étiquette",
+        "en": "Ingredients per label"
+      },
+      "ingredient_label_hint": "Choline 350 mg",
+      "full_ingredients": null,
+      "benefits": {
+        "ar": "لا توجد فائدة محددة معتمدة في هذا الكتالوج",
+        "fr": "Aucun bénéfice spécifique validé dans ce catalogue",
+        "en": "No specific benefit approved in this catalog"
+      },
+      "warnings": {
+        "ar": "تجب مراجعة التركيبة والتحذيرات قبل البيع",
+        "fr": "Vérifier la composition et les précautions avant vente",
+        "en": "Review formula and warnings before sale"
+      },
+      "source": {
+        "manufacturer_catalog": "https://www.solgar.com/solgar-products?format=jelly-beans",
+        "product_url": null,
+        "evidence_reference": "https://ods.od.nih.gov/factsheets/list-all/",
+        "verification": "catalog_listed"
+      },
+      "price_mad": null,
+      "stock": null,
+      "image_url": null,
+      "publication_status": "draft",
+      "requires_label_and_claim_review": true
+    },
+    {
+      "id": "VT-031",
+      "slug": "solgar-l-methionine-500-mg",
+      "brand": "Solgar",
+      "commercial_name": "L-Methionine 500 mg",
+      "name": {
+        "ar": "حمض أميني — L-Methionine 500 mg",
+        "fr": "Acide aminé — L-Methionine 500 mg",
+        "en": "L-Methionine 500 mg"
+      },
+      "category_id": "sports",
+      "main_ingredient_group": {
+        "ar": "حمض أميني",
+        "fr": "Acide aminé",
+        "en": "Amino acid"
+      },
+      "ingredient_label_hint": "L-Methionine 500 mg",
+      "full_ingredients": null,
+      "benefits": {
+        "ar": "يوفر مركبا مشاركا في وظائف الجسم؛ الفائدة الإضافية غير مؤكدة",
+        "fr": "Apporte un composé impliqué dans les fonctions corporelles; bénéfice supplémentaire incertain",
+        "en": "Provides a compound involved in body functions; supplemental benefit uncertain"
+      },
+      "warnings": {
+        "ar": "راجع مختصا عند استعمال الأدوية أو مرض الكلى",
+        "fr": "Consulter en cas de médicaments ou maladie rénale",
+        "en": "Seek advice with medicines or kidney disease"
+      },
+      "source": {
+        "manufacturer_catalog": "https://www.solgar.com/solgar-products?format=jelly-beans",
+        "product_url": null,
+        "evidence_reference": "https://ods.od.nih.gov/factsheets/list-all/",
+        "verification": "catalog_listed"
+      },
+      "price_mad": null,
+      "stock": null,
+      "image_url": null,
+      "publication_status": "draft",
+      "requires_label_and_claim_review": true
+    },
+    {
+      "id": "VT-032",
+      "slug": "solgar-l-theanine-150-mg",
+      "brand": "Solgar",
+      "commercial_name": "L-Theanine 150 mg",
+      "name": {
+        "ar": "حمض أميني — L-Theanine 150 mg",
+        "fr": "Acide aminé — L-Theanine 150 mg",
+        "en": "L-Theanine 150 mg"
+      },
+      "category_id": "sports",
+      "main_ingredient_group": {
+        "ar": "حمض أميني",
+        "fr": "Acide aminé",
+        "en": "Amino acid"
+      },
+      "ingredient_label_hint": "L-Theanine 150 mg",
+      "full_ingredients": null,
+      "benefits": {
+        "ar": "يوفر مركبا مشاركا في وظائف الجسم؛ الفائدة الإضافية غير مؤكدة",
+        "fr": "Apporte un composé impliqué dans les fonctions corporelles; bénéfice supplémentaire incertain",
+        "en": "Provides a compound involved in body functions; supplemental benefit uncertain"
+      },
+      "warnings": {
+        "ar": "راجع مختصا عند استعمال الأدوية أو مرض الكلى",
+        "fr": "Consulter en cas de médicaments ou maladie rénale",
+        "en": "Seek advice with medicines or kidney disease"
+      },
+      "source": {
+        "manufacturer_catalog": "https://www.solgar.com/solgar-products?format=jelly-beans",
+        "product_url": null,
+        "evidence_reference": "https://ods.od.nih.gov/factsheets/list-all/",
+        "verification": "catalog_listed"
+      },
+      "price_mad": null,
+      "stock": null,
+      "image_url": null,
+      "publication_status": "draft",
+      "requires_label_and_claim_review": true
+    },
+    {
+      "id": "VT-033",
+      "slug": "solgar-beta-carotene-25000-iu",
+      "brand": "Solgar",
+      "commercial_name": "Beta Carotene 25000 IU",
+      "name": {
+        "ar": "فيتامين أ — Beta Carotene 25000 IU",
+        "fr": "Vitamine A — Beta Carotene 25000 IU",
+        "en": "Beta Carotene 25000 IU"
+      },
+      "category_id": "vitamins",
+      "main_ingredient_group": {
+        "ar": "فيتامين أ",
+        "fr": "Vitamine A",
+        "en": "Vitamin A"
+      },
+      "ingredient_label_hint": "Beta Carotene 25000 IU",
+      "full_ingredients": null,
+      "benefits": {
+        "ar": "يدعم النظر والمناعة",
+        "fr": "Soutient la vision et l’immunité",
+        "en": "Supports vision and immunity"
+      },
+      "warnings": {
+        "ar": "تجنب الإفراط خصوصا أثناء الحمل",
+        "fr": "Éviter les excès, surtout pendant la grossesse",
+        "en": "Avoid excess, especially during pregnancy"
+      },
+      "source": {
+        "manufacturer_catalog": "https://www.solgar.com/solgar-products?format=jelly-beans",
+        "product_url": null,
+        "evidence_reference": "https://ods.od.nih.gov/factsheets/list-all/",
+        "verification": "catalog_listed"
+      },
+      "price_mad": null,
+      "stock": null,
+      "image_url": null,
+      "publication_status": "draft",
+      "requires_label_and_claim_review": true
+    },
+    {
+      "id": "VT-034",
+      "slug": "solgar-saw-palmetto-berries",
+      "brand": "Solgar",
+      "commercial_name": "Saw Palmetto Berries",
+      "name": {
+        "ar": "مستخلص نباتي — Saw Palmetto Berries",
+        "fr": "Extrait végétal — Saw Palmetto Berries",
+        "en": "Saw Palmetto Berries"
+      },
+      "category_id": "herbs",
+      "main_ingredient_group": {
+        "ar": "مستخلص نباتي",
+        "fr": "Extrait végétal",
+        "en": "Botanical extract"
+      },
+      "ingredient_label_hint": "Saw Palmetto Berries",
+      "full_ingredients": null,
+      "benefits": {
+        "ar": "الأدلة السريرية محدودة أو متفاوتة",
+        "fr": "Les preuves cliniques sont limitées ou variables",
+        "en": "Clinical evidence is limited or mixed"
+      },
+      "warnings": {
+        "ar": "راجع مختصا مع الأدوية أو الحمل أو أمراض الكبد",
+        "fr": "Consulter en cas de médicaments, grossesse ou maladie hépatique",
+        "en": "Seek advice with medicines, pregnancy or liver disease"
+      },
+      "source": {
+        "manufacturer_catalog": "https://www.solgar.com/solgar-products?format=jelly-beans",
+        "product_url": null,
+        "evidence_reference": "https://ods.od.nih.gov/factsheets/list-all/",
+        "verification": "catalog_listed"
+      },
+      "price_mad": null,
+      "stock": null,
+      "image_url": null,
+      "publication_status": "draft",
+      "requires_label_and_claim_review": true
+    },
+    {
+      "id": "VT-035",
+      "slug": "solgar-ashwagandha-root-extract",
+      "brand": "Solgar",
+      "commercial_name": "Ashwagandha Root Extract",
+      "name": {
+        "ar": "مستخلص نباتي — Ashwagandha Root Extract",
+        "fr": "Extrait végétal — Ashwagandha Root Extract",
+        "en": "Ashwagandha Root Extract"
+      },
+      "category_id": "herbs",
+      "main_ingredient_group": {
+        "ar": "مستخلص نباتي",
+        "fr": "Extrait végétal",
+        "en": "Botanical extract"
+      },
+      "ingredient_label_hint": "Ashwagandha Root Extract",
+      "full_ingredients": null,
+      "benefits": {
+        "ar": "الأدلة السريرية محدودة أو متفاوتة",
+        "fr": "Les preuves cliniques sont limitées ou variables",
+        "en": "Clinical evidence is limited or mixed"
+      },
+      "warnings": {
+        "ar": "راجع مختصا مع الأدوية أو الحمل أو أمراض الكبد",
+        "fr": "Consulter en cas de médicaments, grossesse ou maladie hépatique",
+        "en": "Seek advice with medicines, pregnancy or liver disease"
+      },
+      "source": {
+        "manufacturer_catalog": "https://www.solgar.com/solgar-products?format=jelly-beans",
+        "product_url": null,
+        "evidence_reference": "https://ods.od.nih.gov/factsheets/list-all/",
+        "verification": "catalog_listed"
+      },
+      "price_mad": null,
+      "stock": null,
+      "image_url": null,
+      "publication_status": "draft",
+      "requires_label_and_claim_review": true
+    },
+    {
+      "id": "VT-036",
+      "slug": "solgar-fp-cinnamon",
+      "brand": "Solgar",
+      "commercial_name": "FP Cinnamon",
+      "name": {
+        "ar": "مستخلص نباتي — FP Cinnamon",
+        "fr": "Extrait végétal — FP Cinnamon",
+        "en": "FP Cinnamon"
+      },
+      "category_id": "herbs",
+      "main_ingredient_group": {
+        "ar": "مستخلص نباتي",
+        "fr": "Extrait végétal",
+        "en": "Botanical extract"
+      },
+      "ingredient_label_hint": "FP Cinnamon",
+      "full_ingredients": null,
+      "benefits": {
+        "ar": "الأدلة السريرية محدودة أو متفاوتة",
+        "fr": "Les preuves cliniques sont limitées ou variables",
+        "en": "Clinical evidence is limited or mixed"
+      },
+      "warnings": {
+        "ar": "راجع مختصا مع الأدوية أو الحمل أو أمراض الكبد",
+        "fr": "Consulter en cas de médicaments, grossesse ou maladie hépatique",
+        "en": "Seek advice with medicines, pregnancy or liver disease"
+      },
+      "source": {
+        "manufacturer_catalog": "https://www.solgar.com/solgar-products?format=jelly-beans",
+        "product_url": null,
+        "evidence_reference": "https://ods.od.nih.gov/factsheets/list-all/",
+        "verification": "catalog_listed"
+      },
+      "price_mad": null,
+      "stock": null,
+      "image_url": null,
+      "publication_status": "draft",
+      "requires_label_and_claim_review": true
+    },
+    {
+      "id": "VT-037",
+      "slug": "solgar-natural-astaxanthin-5-mg",
+      "brand": "Solgar",
+      "commercial_name": "Natural Astaxanthin 5 mg",
+      "name": {
+        "ar": "مكونات حسب الملصق — Natural Astaxanthin 5 mg",
+        "fr": "Ingrédients selon étiquette — Natural Astaxanthin 5 mg",
+        "en": "Natural Astaxanthin 5 mg"
+      },
+      "category_id": "wellness",
+      "main_ingredient_group": {
+        "ar": "مكونات حسب الملصق",
+        "fr": "Ingrédients selon étiquette",
+        "en": "Ingredients per label"
+      },
+      "ingredient_label_hint": "Natural Astaxanthin 5 mg",
+      "full_ingredients": null,
+      "benefits": {
+        "ar": "لا توجد فائدة محددة معتمدة في هذا الكتالوج",
+        "fr": "Aucun bénéfice spécifique validé dans ce catalogue",
+        "en": "No specific benefit approved in this catalog"
+      },
+      "warnings": {
+        "ar": "تجب مراجعة التركيبة والتحذيرات قبل البيع",
+        "fr": "Vérifier la composition et les précautions avant vente",
+        "en": "Review formula and warnings before sale"
+      },
+      "source": {
+        "manufacturer_catalog": "https://www.solgar.com/solgar-products?format=jelly-beans",
+        "product_url": null,
+        "evidence_reference": "https://ods.od.nih.gov/factsheets/list-all/",
+        "verification": "catalog_listed"
+      },
+      "price_mad": null,
+      "stock": null,
+      "image_url": null,
+      "publication_status": "draft",
+      "requires_label_and_claim_review": true
+    },
+    {
+      "id": "VT-038",
+      "slug": "solgar-vitamin-b6-25-mg",
+      "brand": "Solgar",
+      "commercial_name": "Vitamin B6 25 mg",
+      "name": {
+        "ar": "فيتامينات ب — Vitamin B6 25 mg",
+        "fr": "Vitamines B — Vitamin B6 25 mg",
+        "en": "Vitamin B6 25 mg"
+      },
+      "category_id": "vitamins",
+      "main_ingredient_group": {
+        "ar": "فيتامينات ب",
+        "fr": "Vitamines B",
+        "en": "B vitamins"
+      },
+      "ingredient_label_hint": "Vitamin B6 25 mg",
+      "full_ingredients": null,
+      "benefits": {
+        "ar": "تساهم في استقلاب الطاقة",
+        "fr": "Contribuent au métabolisme énergétique",
+        "en": "Support energy metabolism"
+      },
+      "warnings": {
+        "ar": "الإفراط المزمن في ب6 قد يضر الأعصاب",
+        "fr": "Un excès chronique de B6 peut léser les nerfs",
+        "en": "Chronic excess B6 may damage nerves"
+      },
+      "source": {
+        "manufacturer_catalog": "https://www.solgar.com/solgar-products?format=jelly-beans",
+        "product_url": null,
+        "evidence_reference": "https://ods.od.nih.gov/factsheets/list-all/",
+        "verification": "catalog_listed"
+      },
+      "price_mad": null,
+      "stock": null,
+      "image_url": null,
+      "publication_status": "draft",
+      "requires_label_and_claim_review": true
+    },
+    {
+      "id": "VT-039",
+      "slug": "solgar-flavo-zinc-zinc-lozenge",
+      "brand": "Solgar",
+      "commercial_name": "Flavo-Zinc Zinc Lozenge",
+      "name": {
+        "ar": "الزنك — Flavo-Zinc Zinc Lozenge",
+        "fr": "Zinc — Flavo-Zinc Zinc Lozenge",
+        "en": "Flavo-Zinc Zinc Lozenge"
+      },
+      "category_id": "minerals",
+      "main_ingredient_group": {
+        "ar": "الزنك",
+        "fr": "Zinc",
+        "en": "Zinc"
+      },
+      "ingredient_label_hint": "Flavo-Zinc Zinc Lozenge",
+      "full_ingredients": null,
+      "benefits": {
+        "ar": "يدعم المناعة والوظائف الإنجابية الطبيعية",
+        "fr": "Soutient l’immunité et la fonction reproductive normale",
+        "en": "Supports immunity and normal reproductive function"
+      },
+      "warnings": {
+        "ar": "الإفراط قد يسبب نقص النحاس",
+        "fr": "Un excès peut provoquer une carence en cuivre",
+        "en": "Excess may cause copper deficiency"
+      },
+      "source": {
+        "manufacturer_catalog": "https://www.solgar.com/solgar-products?format=jelly-beans",
+        "product_url": null,
+        "evidence_reference": "https://ods.od.nih.gov/factsheets/list-all/",
+        "verification": "catalog_listed"
+      },
+      "price_mad": null,
+      "stock": null,
+      "image_url": null,
+      "publication_status": "draft",
+      "requires_label_and_claim_review": true
+    },
+    {
+      "id": "VT-040",
+      "slug": "solgar-u-cubes-children-s-vitamin-c-gummies",
+      "brand": "Solgar",
+      "commercial_name": "U-Cubes Children’s Vitamin C Gummies",
+      "name": {
+        "ar": "فيتامين ج — U-Cubes Children’s Vitamin C Gummies",
+        "fr": "Vitamine C — U-Cubes Children’s Vitamin C Gummies",
+        "en": "U-Cubes Children’s Vitamin C Gummies"
+      },
+      "category_id": "vitamins",
+      "main_ingredient_group": {
+        "ar": "فيتامين ج",
+        "fr": "Vitamine C",
+        "en": "Vitamin C"
+      },
+      "ingredient_label_hint": "U-Cubes Children’s Vitamin C Gummies",
+      "full_ingredients": null,
+      "benefits": {
+        "ar": "يدعم تكوين الكولاجين والمناعة",
+        "fr": "Contribue à la formation du collagène et à l’immunité",
+        "en": "Supports collagen formation and immune function"
+      },
+      "warnings": {
+        "ar": "الجرعات العالية قد تسبب اضطرابات هضمية؛ الحذر مع حصى الكلى",
+        "fr": "Les doses élevées peuvent causer des troubles digestifs; prudence en cas de calculs rénaux",
+        "en": "High doses may cause digestive upset; caution with kidney stones"
+      },
+      "source": {
+        "manufacturer_catalog": "https://www.solgar.com/solgar-products?format=jelly-beans",
+        "product_url": null,
+        "evidence_reference": "https://ods.od.nih.gov/factsheets/list-all/",
+        "verification": "catalog_listed"
+      },
+      "price_mad": null,
+      "stock": null,
+      "image_url": null,
+      "publication_status": "draft",
+      "requires_label_and_claim_review": true
+    },
+    {
+      "id": "VT-041",
+      "slug": "solgar-vitamin-e-1000-iu",
+      "brand": "Solgar",
+      "commercial_name": "Vitamin E 1000 IU",
+      "name": {
+        "ar": "فيتامين هـ — Vitamin E 1000 IU",
+        "fr": "Vitamine E — Vitamin E 1000 IU",
+        "en": "Vitamin E 1000 IU"
+      },
+      "category_id": "vitamins",
+      "main_ingredient_group": {
+        "ar": "فيتامين هـ",
+        "fr": "Vitamine E",
+        "en": "Vitamin E"
+      },
+      "ingredient_label_hint": "Vitamin E 1000 IU",
+      "full_ingredients": null,
+      "benefits": {
+        "ar": "يساهم في حماية الخلايا من الأكسدة",
+        "fr": "Contribue à la protection antioxydante",
+        "en": "Supports antioxidant protection"
+      },
+      "warnings": {
+        "ar": "الجرعات العالية قد تزيد خطر النزيف",
+        "fr": "Les fortes doses peuvent augmenter le risque de saignement",
+        "en": "High doses may increase bleeding risk"
+      },
+      "source": {
+        "manufacturer_catalog": "https://www.solgar.com/solgar-products?format=jelly-beans",
+        "product_url": null,
+        "evidence_reference": "https://ods.od.nih.gov/factsheets/list-all/",
+        "verification": "catalog_listed"
+      },
+      "price_mad": null,
+      "stock": null,
+      "image_url": null,
+      "publication_status": "draft",
+      "requires_label_and_claim_review": true
+    },
+    {
+      "id": "VT-042",
+      "slug": "solgar-folate-666-mcg-dfe",
+      "brand": "Solgar",
+      "commercial_name": "Folate 666 mcg DFE",
+      "name": {
+        "ar": "الفولات — Folate 666 mcg DFE",
+        "fr": "Folates — Folate 666 mcg DFE",
+        "en": "Folate 666 mcg DFE"
+      },
+      "category_id": "vitamins",
+      "main_ingredient_group": {
+        "ar": "الفولات",
+        "fr": "Folates",
+        "en": "Folate"
+      },
+      "ingredient_label_hint": "Folate 666 mcg DFE",
+      "full_ingredients": null,
+      "benefits": {
+        "ar": "يدعم انقسام الخلايا وتكوين الدم",
+        "fr": "Soutient la division cellulaire et la formation du sang",
+        "en": "Supports cell division and blood formation"
+      },
+      "warnings": {
+        "ar": "الجرعات العالية قد تخفي نقص ب12",
+        "fr": "Les fortes doses peuvent masquer une carence en B12",
+        "en": "High doses may mask B12 deficiency"
+      },
+      "source": {
+        "manufacturer_catalog": "https://www.solgar.com/solgar-products?format=jelly-beans",
+        "product_url": null,
+        "evidence_reference": "https://ods.od.nih.gov/factsheets/list-all/",
+        "verification": "catalog_listed"
+      },
+      "price_mad": null,
+      "stock": null,
+      "image_url": null,
+      "publication_status": "draft",
+      "requires_label_and_claim_review": true
+    },
+    {
+      "id": "VT-043",
+      "slug": "solgar-extra-strength-glucosamine-chondroitin-msm-with-ester-c",
+      "brand": "Solgar",
+      "commercial_name": "Extra Strength Glucosamine Chondroitin MSM with Ester-C",
+      "name": {
+        "ar": "مكونات دعم المفاصل — Extra Strength Glucosamine Chondroitin MSM with Ester-C",
+        "fr": "Ingrédients articulaires — Extra Strength Glucosamine Chondroitin MSM with Ester-C",
+        "en": "Extra Strength Glucosamine Chondroitin MSM with Ester-C"
+      },
+      "category_id": "joints",
+      "main_ingredient_group": {
+        "ar": "مكونات دعم المفاصل",
+        "fr": "Ingrédients articulaires",
+        "en": "Joint support ingredients"
+      },
+      "ingredient_label_hint": "Extra Strength Glucosamine Chondroitin MSM with Ester-C",
+      "full_ingredients": null,
+      "benefits": {
+        "ar": "الأدلة على تخفيف أعراض المفاصل متفاوتة",
+        "fr": "Les preuves concernant les symptômes articulaires sont variables",
+        "en": "Evidence for joint symptom relief is mixed"
+      },
+      "warnings": {
+        "ar": "تحقق من الحساسية والتداخل مع الوارفارين",
+        "fr": "Vérifier allergies et interaction avec la warfarine",
+        "en": "Check allergies and warfarin interaction"
+      },
+      "source": {
+        "manufacturer_catalog": "https://www.solgar.com/solgar-products?format=jelly-beans",
+        "product_url": null,
+        "evidence_reference": "https://ods.od.nih.gov/factsheets/list-all/",
+        "verification": "catalog_listed"
+      },
+      "price_mad": null,
+      "stock": null,
+      "image_url": null,
+      "publication_status": "draft",
+      "requires_label_and_claim_review": true
+    },
+    {
+      "id": "VT-044",
+      "slug": "solgar-vitamin-c-1000-mg-vegetable-capsules",
+      "brand": "Solgar",
+      "commercial_name": "Vitamin C 1000 mg Vegetable Capsules",
+      "name": {
+        "ar": "فيتامين ج — Vitamin C 1000 mg Vegetable Capsules",
+        "fr": "Vitamine C — Vitamin C 1000 mg Vegetable Capsules",
+        "en": "Vitamin C 1000 mg Vegetable Capsules"
+      },
+      "category_id": "vitamins",
+      "main_ingredient_group": {
+        "ar": "فيتامين ج",
+        "fr": "Vitamine C",
+        "en": "Vitamin C"
+      },
+      "ingredient_label_hint": "Vitamin C 1000 mg Vegetable Capsules",
+      "full_ingredients": null,
+      "benefits": {
+        "ar": "يدعم تكوين الكولاجين والمناعة",
+        "fr": "Contribue à la formation du collagène et à l’immunité",
+        "en": "Supports collagen formation and immune function"
+      },
+      "warnings": {
+        "ar": "الجرعات العالية قد تسبب اضطرابات هضمية؛ الحذر مع حصى الكلى",
+        "fr": "Les doses élevées peuvent causer des troubles digestifs; prudence en cas de calculs rénaux",
+        "en": "High doses may cause digestive upset; caution with kidney stones"
+      },
+      "source": {
+        "manufacturer_catalog": "https://www.solgar.com/solgar-products?format=jelly-beans",
+        "product_url": null,
+        "evidence_reference": "https://ods.od.nih.gov/factsheets/list-all/",
+        "verification": "catalog_listed"
+      },
+      "price_mad": null,
+      "stock": null,
+      "image_url": null,
+      "publication_status": "draft",
+      "requires_label_and_claim_review": true
+    },
+    {
+      "id": "VT-045",
+      "slug": "solgar-chelated-iron",
+      "brand": "Solgar",
+      "commercial_name": "Chelated Iron",
+      "name": {
+        "ar": "الحديد — Chelated Iron",
+        "fr": "Fer — Chelated Iron",
+        "en": "Chelated Iron"
+      },
+      "category_id": "minerals",
+      "main_ingredient_group": {
+        "ar": "الحديد",
+        "fr": "Fer",
+        "en": "Iron"
+      },
+      "ingredient_label_hint": "Chelated Iron",
+      "full_ingredients": null,
+      "benefits": {
+        "ar": "يدعم تكوين الهيموغلوبين",
+        "fr": "Soutient la formation de l’hémoglobine",
+        "en": "Supports hemoglobin formation"
+      },
+      "warnings": {
+        "ar": "لا يستخدم دون حاجة مثبتة؛ خطر التسمم لدى الأطفال",
+        "fr": "À utiliser si besoin établi; risque toxique chez l’enfant",
+        "en": "Use only when needed; poisoning risk in children"
+      },
+      "source": {
+        "manufacturer_catalog": "https://www.solgar.com/solgar-products?format=jelly-beans",
+        "product_url": null,
+        "evidence_reference": "https://ods.od.nih.gov/factsheets/list-all/",
+        "verification": "catalog_listed"
+      },
+      "price_mad": null,
+      "stock": null,
+      "image_url": null,
+      "publication_status": "draft",
+      "requires_label_and_claim_review": true
+    },
+    {
+      "id": "VT-046",
+      "slug": "solgar-dry-vitamin-a-1500-mcg",
+      "brand": "Solgar",
+      "commercial_name": "Dry Vitamin A 1500 mcg",
+      "name": {
+        "ar": "فيتامين أ — Dry Vitamin A 1500 mcg",
+        "fr": "Vitamine A — Dry Vitamin A 1500 mcg",
+        "en": "Dry Vitamin A 1500 mcg"
+      },
+      "category_id": "vitamins",
+      "main_ingredient_group": {
+        "ar": "فيتامين أ",
+        "fr": "Vitamine A",
+        "en": "Vitamin A"
+      },
+      "ingredient_label_hint": "Dry Vitamin A 1500 mcg",
+      "full_ingredients": null,
+      "benefits": {
+        "ar": "يدعم النظر والمناعة",
+        "fr": "Soutient la vision et l’immunité",
+        "en": "Supports vision and immunity"
+      },
+      "warnings": {
+        "ar": "تجنب الإفراط خصوصا أثناء الحمل",
+        "fr": "Éviter les excès, surtout pendant la grossesse",
+        "en": "Avoid excess, especially during pregnancy"
+      },
+      "source": {
+        "manufacturer_catalog": "https://www.solgar.com/solgar-products?format=jelly-beans",
+        "product_url": null,
+        "evidence_reference": "https://ods.od.nih.gov/factsheets/list-all/",
+        "verification": "catalog_listed"
+      },
+      "price_mad": null,
+      "stock": null,
+      "image_url": null,
+      "publication_status": "draft",
+      "requires_label_and_claim_review": true
+    },
+    {
+      "id": "VT-047",
+      "slug": "solgar-sfp-boswellia-resin-extract",
+      "brand": "Solgar",
+      "commercial_name": "SFP Boswellia Resin Extract",
+      "name": {
+        "ar": "مستخلص نباتي — SFP Boswellia Resin Extract",
+        "fr": "Extrait végétal — SFP Boswellia Resin Extract",
+        "en": "SFP Boswellia Resin Extract"
+      },
+      "category_id": "herbs",
+      "main_ingredient_group": {
+        "ar": "مستخلص نباتي",
+        "fr": "Extrait végétal",
+        "en": "Botanical extract"
+      },
+      "ingredient_label_hint": "SFP Boswellia Resin Extract",
+      "full_ingredients": null,
+      "benefits": {
+        "ar": "الأدلة السريرية محدودة أو متفاوتة",
+        "fr": "Les preuves cliniques sont limitées ou variables",
+        "en": "Clinical evidence is limited or mixed"
+      },
+      "warnings": {
+        "ar": "راجع مختصا مع الأدوية أو الحمل أو أمراض الكبد",
+        "fr": "Consulter en cas de médicaments, grossesse ou maladie hépatique",
+        "en": "Seek advice with medicines, pregnancy or liver disease"
+      },
+      "source": {
+        "manufacturer_catalog": "https://www.solgar.com/solgar-products?format=jelly-beans",
+        "product_url": null,
+        "evidence_reference": "https://ods.od.nih.gov/factsheets/list-all/",
+        "verification": "catalog_listed"
+      },
+      "price_mad": null,
+      "stock": null,
+      "image_url": null,
+      "publication_status": "draft",
+      "requires_label_and_claim_review": true
+    },
+    {
+      "id": "VT-048",
+      "slug": "solgar-advanced-multi-billion-dophilus",
+      "brand": "Solgar",
+      "commercial_name": "Advanced Multi-Billion Dophilus",
+      "name": {
+        "ar": "بكتيريا نافعة — Advanced Multi-Billion Dophilus",
+        "fr": "Probiotiques — Advanced Multi-Billion Dophilus",
+        "en": "Advanced Multi-Billion Dophilus"
+      },
+      "category_id": "digestion",
+      "main_ingredient_group": {
+        "ar": "بكتيريا نافعة",
+        "fr": "Probiotiques",
+        "en": "Probiotics"
+      },
+      "ingredient_label_hint": "Advanced Multi-Billion Dophilus",
+      "full_ingredients": null,
+      "benefits": {
+        "ar": "الفائدة الهضمية تعتمد على السلالة",
+        "fr": "Les effets digestifs dépendent des souches",
+        "en": "Digestive benefits depend on strain"
+      },
+      "warnings": {
+        "ar": "الحذر عند ضعف المناعة الشديد",
+        "fr": "Prudence en cas d’immunodépression sévère",
+        "en": "Caution with severe immunosuppression"
+      },
+      "source": {
+        "manufacturer_catalog": "https://www.solgar.com/solgar-products?format=jelly-beans",
+        "product_url": null,
+        "evidence_reference": "https://ods.od.nih.gov/factsheets/list-all/",
+        "verification": "catalog_listed"
+      },
+      "price_mad": null,
+      "stock": null,
+      "image_url": null,
+      "publication_status": "draft",
+      "requires_label_and_claim_review": true
+    },
+    {
+      "id": "VT-049",
+      "slug": "solgar-lutein-20-mg",
+      "brand": "Solgar",
+      "commercial_name": "Lutein 20 mg",
+      "name": {
+        "ar": "مكونات حسب الملصق — Lutein 20 mg",
+        "fr": "Ingrédients selon étiquette — Lutein 20 mg",
+        "en": "Lutein 20 mg"
+      },
+      "category_id": "wellness",
+      "main_ingredient_group": {
+        "ar": "مكونات حسب الملصق",
+        "fr": "Ingrédients selon étiquette",
+        "en": "Ingredients per label"
+      },
+      "ingredient_label_hint": "Lutein 20 mg",
+      "full_ingredients": null,
+      "benefits": {
+        "ar": "لا توجد فائدة محددة معتمدة في هذا الكتالوج",
+        "fr": "Aucun bénéfice spécifique validé dans ce catalogue",
+        "en": "No specific benefit approved in this catalog"
+      },
+      "warnings": {
+        "ar": "تجب مراجعة التركيبة والتحذيرات قبل البيع",
+        "fr": "Vérifier la composition et les précautions avant vente",
+        "en": "Review formula and warnings before sale"
+      },
+      "source": {
+        "manufacturer_catalog": "https://www.solgar.com/solgar-products?format=jelly-beans",
+        "product_url": null,
+        "evidence_reference": "https://ods.od.nih.gov/factsheets/list-all/",
+        "verification": "catalog_listed"
+      },
+      "price_mad": null,
+      "stock": null,
+      "image_url": null,
+      "publication_status": "draft",
+      "requires_label_and_claim_review": true
+    },
+    {
+      "id": "VT-050",
+      "slug": "solgar-yeast-free-selenium-200-mcg",
+      "brand": "Solgar",
+      "commercial_name": "Yeast-Free Selenium 200 mcg",
+      "name": {
+        "ar": "السيلينيوم — Yeast-Free Selenium 200 mcg",
+        "fr": "Sélénium — Yeast-Free Selenium 200 mcg",
+        "en": "Yeast-Free Selenium 200 mcg"
+      },
+      "category_id": "minerals",
+      "main_ingredient_group": {
+        "ar": "السيلينيوم",
+        "fr": "Sélénium",
+        "en": "Selenium"
+      },
+      "ingredient_label_hint": "Yeast-Free Selenium 200 mcg",
+      "full_ingredients": null,
+      "benefits": {
+        "ar": "يدعم وظائف الغدة الدرقية",
+        "fr": "Soutient la fonction thyroïdienne",
+        "en": "Supports thyroid function"
+      },
+      "warnings": {
+        "ar": "الإفراط سام",
+        "fr": "Un excès est toxique",
+        "en": "Excess is toxic"
+      },
+      "source": {
+        "manufacturer_catalog": "https://www.solgar.com/solgar-products?format=jelly-beans",
+        "product_url": null,
+        "evidence_reference": "https://ods.od.nih.gov/factsheets/list-all/",
+        "verification": "catalog_listed"
+      },
+      "price_mad": null,
+      "stock": null,
+      "image_url": null,
+      "publication_status": "draft",
+      "requires_label_and_claim_review": true
+    },
+    {
+      "id": "VT-051",
+      "slug": "solgar-policosanol-20-mg",
+      "brand": "Solgar",
+      "commercial_name": "Policosanol 20 mg",
+      "name": {
+        "ar": "مكونات حسب الملصق — Policosanol 20 mg",
+        "fr": "Ingrédients selon étiquette — Policosanol 20 mg",
+        "en": "Policosanol 20 mg"
+      },
+      "category_id": "wellness",
+      "main_ingredient_group": {
+        "ar": "مكونات حسب الملصق",
+        "fr": "Ingrédients selon étiquette",
+        "en": "Ingredients per label"
+      },
+      "ingredient_label_hint": "Policosanol 20 mg",
+      "full_ingredients": null,
+      "benefits": {
+        "ar": "لا توجد فائدة محددة معتمدة في هذا الكتالوج",
+        "fr": "Aucun bénéfice spécifique validé dans ce catalogue",
+        "en": "No specific benefit approved in this catalog"
+      },
+      "warnings": {
+        "ar": "تجب مراجعة التركيبة والتحذيرات قبل البيع",
+        "fr": "Vérifier la composition et les précautions avant vente",
+        "en": "Review formula and warnings before sale"
+      },
+      "source": {
+        "manufacturer_catalog": "https://www.solgar.com/solgar-products?format=jelly-beans",
+        "product_url": null,
+        "evidence_reference": "https://ods.od.nih.gov/factsheets/list-all/",
+        "verification": "catalog_listed"
+      },
+      "price_mad": null,
+      "stock": null,
+      "image_url": null,
+      "publication_status": "draft",
+      "requires_label_and_claim_review": true
+    },
+    {
+      "id": "VT-052",
+      "slug": "solgar-vitamin-d3-5000-iu",
+      "brand": "Solgar",
+      "commercial_name": "Vitamin D3 5000 IU",
+      "name": {
+        "ar": "فيتامين د — Vitamin D3 5000 IU",
+        "fr": "Vitamine D — Vitamin D3 5000 IU",
+        "en": "Vitamin D3 5000 IU"
+      },
+      "category_id": "vitamins",
+      "main_ingredient_group": {
+        "ar": "فيتامين د",
+        "fr": "Vitamine D",
+        "en": "Vitamin D"
+      },
+      "ingredient_label_hint": "Vitamin D3 5000 IU",
+      "full_ingredients": null,
+      "benefits": {
+        "ar": "يدعم امتصاص الكالسيوم وصحة العظام",
+        "fr": "Favorise l’absorption du calcium et la santé osseuse",
+        "en": "Supports calcium absorption and bone health"
+      },
+      "warnings": {
+        "ar": "الإفراط قد يسبب ارتفاع الكالسيوم",
+        "fr": "Un excès peut provoquer une hypercalcémie",
+        "en": "Excess may cause hypercalcemia"
+      },
+      "source": {
+        "manufacturer_catalog": "https://www.solgar.com/solgar-products?format=jelly-beans",
+        "product_url": null,
+        "evidence_reference": "https://ods.od.nih.gov/factsheets/list-all/",
+        "verification": "catalog_listed"
+      },
+      "price_mad": null,
+      "stock": null,
+      "image_url": null,
+      "publication_status": "draft",
+      "requires_label_and_claim_review": true
+    },
+    {
+      "id": "VT-053",
+      "slug": "solgar-folate-1333-mcg-dfe",
+      "brand": "Solgar",
+      "commercial_name": "Folate 1333 mcg DFE",
+      "name": {
+        "ar": "الفولات — Folate 1333 mcg DFE",
+        "fr": "Folates — Folate 1333 mcg DFE",
+        "en": "Folate 1333 mcg DFE"
+      },
+      "category_id": "vitamins",
+      "main_ingredient_group": {
+        "ar": "الفولات",
+        "fr": "Folates",
+        "en": "Folate"
+      },
+      "ingredient_label_hint": "Folate 1333 mcg DFE",
+      "full_ingredients": null,
+      "benefits": {
+        "ar": "يدعم انقسام الخلايا وتكوين الدم",
+        "fr": "Soutient la division cellulaire et la formation du sang",
+        "en": "Supports cell division and blood formation"
+      },
+      "warnings": {
+        "ar": "الجرعات العالية قد تخفي نقص ب12",
+        "fr": "Les fortes doses peuvent masquer une carence en B12",
+        "en": "High doses may mask B12 deficiency"
+      },
+      "source": {
+        "manufacturer_catalog": "https://www.solgar.com/solgar-products?format=jelly-beans",
+        "product_url": null,
+        "evidence_reference": "https://ods.od.nih.gov/factsheets/list-all/",
+        "verification": "catalog_listed"
+      },
+      "price_mad": null,
+      "stock": null,
+      "image_url": null,
+      "publication_status": "draft",
+      "requires_label_and_claim_review": true
+    },
+    {
+      "id": "VT-054",
+      "slug": "solgar-biotin-10000-mcg",
+      "brand": "Solgar",
+      "commercial_name": "Biotin 10000 mcg",
+      "name": {
+        "ar": "البيوتين — Biotin 10000 mcg",
+        "fr": "Biotine — Biotin 10000 mcg",
+        "en": "Biotin 10000 mcg"
+      },
+      "category_id": "beauty",
+      "main_ingredient_group": {
+        "ar": "البيوتين",
+        "fr": "Biotine",
+        "en": "Biotin"
+      },
+      "ingredient_label_hint": "Biotin 10000 mcg",
+      "full_ingredients": null,
+      "benefits": {
+        "ar": "يساهم في استقلاب المغذيات",
+        "fr": "Contribue au métabolisme des nutriments",
+        "en": "Supports nutrient metabolism"
+      },
+      "warnings": {
+        "ar": "قد يشوش نتائج التحاليل المخبرية",
+        "fr": "Peut fausser les analyses biologiques",
+        "en": "May interfere with laboratory tests"
+      },
+      "source": {
+        "manufacturer_catalog": "https://www.solgar.com/solgar-products?format=jelly-beans",
+        "product_url": null,
+        "evidence_reference": "https://ods.od.nih.gov/factsheets/list-all/",
+        "verification": "catalog_listed"
+      },
+      "price_mad": null,
+      "stock": null,
+      "image_url": null,
+      "publication_status": "draft",
+      "requires_label_and_claim_review": true
+    },
+    {
+      "id": "VT-055",
+      "slug": "solgar-vitamin-b12-1000-mcg-nuggets",
+      "brand": "Solgar",
+      "commercial_name": "Vitamin B12 1000 mcg Nuggets",
+      "name": {
+        "ar": "فيتامين ب12 — Vitamin B12 1000 mcg Nuggets",
+        "fr": "Vitamine B12 — Vitamin B12 1000 mcg Nuggets",
+        "en": "Vitamin B12 1000 mcg Nuggets"
+      },
+      "category_id": "vitamins",
+      "main_ingredient_group": {
+        "ar": "فيتامين ب12",
+        "fr": "Vitamine B12",
+        "en": "Vitamin B12"
+      },
+      "ingredient_label_hint": "Vitamin B12 1000 mcg Nuggets",
+      "full_ingredients": null,
+      "benefits": {
+        "ar": "يدعم الأعصاب وتكوين خلايا الدم",
+        "fr": "Soutient les nerfs et la formation des cellules sanguines",
+        "en": "Supports nerve function and blood cell formation"
+      },
+      "warnings": {
+        "ar": "لا يغني عن تشخيص سبب النقص",
+        "fr": "Ne remplace pas le diagnostic de la carence",
+        "en": "Does not replace diagnosis of deficiency"
+      },
+      "source": {
+        "manufacturer_catalog": "https://www.solgar.com/solgar-products?format=jelly-beans",
+        "product_url": null,
+        "evidence_reference": "https://ods.od.nih.gov/factsheets/list-all/",
+        "verification": "catalog_listed"
+      },
+      "price_mad": null,
+      "stock": null,
+      "image_url": null,
+      "publication_status": "draft",
+      "requires_label_and_claim_review": true
+    },
+    {
+      "id": "VT-056",
+      "slug": "solgar-vitamin-d3-2200-iu",
+      "brand": "Solgar",
+      "commercial_name": "Vitamin D3 2200 IU",
+      "name": {
+        "ar": "فيتامين د — Vitamin D3 2200 IU",
+        "fr": "Vitamine D — Vitamin D3 2200 IU",
+        "en": "Vitamin D3 2200 IU"
+      },
+      "category_id": "vitamins",
+      "main_ingredient_group": {
+        "ar": "فيتامين د",
+        "fr": "Vitamine D",
+        "en": "Vitamin D"
+      },
+      "ingredient_label_hint": "Vitamin D3 2200 IU",
+      "full_ingredients": null,
+      "benefits": {
+        "ar": "يدعم امتصاص الكالسيوم وصحة العظام",
+        "fr": "Favorise l’absorption du calcium et la santé osseuse",
+        "en": "Supports calcium absorption and bone health"
+      },
+      "warnings": {
+        "ar": "الإفراط قد يسبب ارتفاع الكالسيوم",
+        "fr": "Un excès peut provoquer une hypercalcémie",
+        "en": "Excess may cause hypercalcemia"
+      },
+      "source": {
+        "manufacturer_catalog": "https://www.solgar.com/solgar-products?format=jelly-beans",
+        "product_url": null,
+        "evidence_reference": "https://ods.od.nih.gov/factsheets/list-all/",
+        "verification": "catalog_listed"
+      },
+      "price_mad": null,
+      "stock": null,
+      "image_url": null,
+      "publication_status": "draft",
+      "requires_label_and_claim_review": true
+    },
+    {
+      "id": "VT-057",
+      "slug": "solgar-vitamin-c-1000-mg-tablets",
+      "brand": "Solgar",
+      "commercial_name": "Vitamin C 1000 mg Tablets",
+      "name": {
+        "ar": "فيتامين ج — Vitamin C 1000 mg Tablets",
+        "fr": "Vitamine C — Vitamin C 1000 mg Tablets",
+        "en": "Vitamin C 1000 mg Tablets"
+      },
+      "category_id": "vitamins",
+      "main_ingredient_group": {
+        "ar": "فيتامين ج",
+        "fr": "Vitamine C",
+        "en": "Vitamin C"
+      },
+      "ingredient_label_hint": "Vitamin C 1000 mg Tablets",
+      "full_ingredients": null,
+      "benefits": {
+        "ar": "يدعم تكوين الكولاجين والمناعة",
+        "fr": "Contribue à la formation du collagène et à l’immunité",
+        "en": "Supports collagen formation and immune function"
+      },
+      "warnings": {
+        "ar": "الجرعات العالية قد تسبب اضطرابات هضمية؛ الحذر مع حصى الكلى",
+        "fr": "Les doses élevées peuvent causer des troubles digestifs; prudence en cas de calculs rénaux",
+        "en": "High doses may cause digestive upset; caution with kidney stones"
+      },
+      "source": {
+        "manufacturer_catalog": "https://www.solgar.com/solgar-products?format=jelly-beans",
+        "product_url": null,
+        "evidence_reference": "https://ods.od.nih.gov/factsheets/list-all/",
+        "verification": "catalog_listed"
+      },
+      "price_mad": null,
+      "stock": null,
+      "image_url": null,
+      "publication_status": "draft",
+      "requires_label_and_claim_review": true
+    },
+    {
+      "id": "VT-058",
+      "slug": "solgar-ester-c-with-bioflavonoids-1000-mg",
+      "brand": "Solgar",
+      "commercial_name": "Ester-C with Bioflavonoids 1000 mg",
+      "name": {
+        "ar": "فيتامين ج — Ester-C with Bioflavonoids 1000 mg",
+        "fr": "Vitamine C — Ester-C with Bioflavonoids 1000 mg",
+        "en": "Ester-C with Bioflavonoids 1000 mg"
+      },
+      "category_id": "vitamins",
+      "main_ingredient_group": {
+        "ar": "فيتامين ج",
+        "fr": "Vitamine C",
+        "en": "Vitamin C"
+      },
+      "ingredient_label_hint": "Ester-C with Bioflavonoids 1000 mg",
+      "full_ingredients": null,
+      "benefits": {
+        "ar": "يدعم تكوين الكولاجين والمناعة",
+        "fr": "Contribue à la formation du collagène et à l’immunité",
+        "en": "Supports collagen formation and immune function"
+      },
+      "warnings": {
+        "ar": "الجرعات العالية قد تسبب اضطرابات هضمية؛ الحذر مع حصى الكلى",
+        "fr": "Les doses élevées peuvent causer des troubles digestifs; prudence en cas de calculs rénaux",
+        "en": "High doses may cause digestive upset; caution with kidney stones"
+      },
+      "source": {
+        "manufacturer_catalog": "https://www.solgar.com/solgar-products?format=jelly-beans",
+        "product_url": null,
+        "evidence_reference": "https://ods.od.nih.gov/factsheets/list-all/",
+        "verification": "catalog_listed"
+      },
+      "price_mad": null,
+      "stock": null,
+      "image_url": null,
+      "publication_status": "draft",
+      "requires_label_and_claim_review": true
+    },
+    {
+      "id": "VT-059",
+      "slug": "solgar-ester-c-plus-500-mg-with-citrus-bioflavonoids",
+      "brand": "Solgar",
+      "commercial_name": "Ester-C Plus 500 mg with Citrus Bioflavonoids",
+      "name": {
+        "ar": "فيتامين ج — Ester-C Plus 500 mg with Citrus Bioflavonoids",
+        "fr": "Vitamine C — Ester-C Plus 500 mg with Citrus Bioflavonoids",
+        "en": "Ester-C Plus 500 mg with Citrus Bioflavonoids"
+      },
+      "category_id": "vitamins",
+      "main_ingredient_group": {
+        "ar": "فيتامين ج",
+        "fr": "Vitamine C",
+        "en": "Vitamin C"
+      },
+      "ingredient_label_hint": "Ester-C Plus 500 mg with Citrus Bioflavonoids",
+      "full_ingredients": null,
+      "benefits": {
+        "ar": "يدعم تكوين الكولاجين والمناعة",
+        "fr": "Contribue à la formation du collagène et à l’immunité",
+        "en": "Supports collagen formation and immune function"
+      },
+      "warnings": {
+        "ar": "الجرعات العالية قد تسبب اضطرابات هضمية؛ الحذر مع حصى الكلى",
+        "fr": "Les doses élevées peuvent causer des troubles digestifs; prudence en cas de calculs rénaux",
+        "en": "High doses may cause digestive upset; caution with kidney stones"
+      },
+      "source": {
+        "manufacturer_catalog": "https://www.solgar.com/solgar-products?format=jelly-beans",
+        "product_url": null,
+        "evidence_reference": "https://ods.od.nih.gov/factsheets/list-all/",
+        "verification": "catalog_listed"
+      },
+      "price_mad": null,
+      "stock": null,
+      "image_url": null,
+      "publication_status": "draft",
+      "requires_label_and_claim_review": true
+    },
+    {
+      "id": "VT-060",
+      "slug": "solgar-lutein-40-mg",
+      "brand": "Solgar",
+      "commercial_name": "Lutein 40 mg",
+      "name": {
+        "ar": "مكونات حسب الملصق — Lutein 40 mg",
+        "fr": "Ingrédients selon étiquette — Lutein 40 mg",
+        "en": "Lutein 40 mg"
+      },
+      "category_id": "wellness",
+      "main_ingredient_group": {
+        "ar": "مكونات حسب الملصق",
+        "fr": "Ingrédients selon étiquette",
+        "en": "Ingredients per label"
+      },
+      "ingredient_label_hint": "Lutein 40 mg",
+      "full_ingredients": null,
+      "benefits": {
+        "ar": "لا توجد فائدة محددة معتمدة في هذا الكتالوج",
+        "fr": "Aucun bénéfice spécifique validé dans ce catalogue",
+        "en": "No specific benefit approved in this catalog"
+      },
+      "warnings": {
+        "ar": "تجب مراجعة التركيبة والتحذيرات قبل البيع",
+        "fr": "Vérifier la composition et les précautions avant vente",
+        "en": "Review formula and warnings before sale"
+      },
+      "source": {
+        "manufacturer_catalog": "https://www.solgar.com/solgar-products?format=jelly-beans",
+        "product_url": null,
+        "evidence_reference": "https://ods.od.nih.gov/factsheets/list-all/",
+        "verification": "catalog_listed"
+      },
+      "price_mad": null,
+      "stock": null,
+      "image_url": null,
+      "publication_status": "draft",
+      "requires_label_and_claim_review": true
+    },
+    {
+      "id": "VT-061",
+      "slug": "solgar-vitamin-d3-1000-iu",
+      "brand": "Solgar",
+      "commercial_name": "Vitamin D3 1000 IU",
+      "name": {
+        "ar": "فيتامين د — Vitamin D3 1000 IU",
+        "fr": "Vitamine D — Vitamin D3 1000 IU",
+        "en": "Vitamin D3 1000 IU"
+      },
+      "category_id": "vitamins",
+      "main_ingredient_group": {
+        "ar": "فيتامين د",
+        "fr": "Vitamine D",
+        "en": "Vitamin D"
+      },
+      "ingredient_label_hint": "Vitamin D3 1000 IU",
+      "full_ingredients": null,
+      "benefits": {
+        "ar": "يدعم امتصاص الكالسيوم وصحة العظام",
+        "fr": "Favorise l’absorption du calcium et la santé osseuse",
+        "en": "Supports calcium absorption and bone health"
+      },
+      "warnings": {
+        "ar": "الإفراط قد يسبب ارتفاع الكالسيوم",
+        "fr": "Un excès peut provoquer une hypercalcémie",
+        "en": "Excess may cause hypercalcemia"
+      },
+      "source": {
+        "manufacturer_catalog": "https://www.solgar.com/solgar-products?format=jelly-beans",
+        "product_url": null,
+        "evidence_reference": "https://ods.od.nih.gov/factsheets/list-all/",
+        "verification": "catalog_listed"
+      },
+      "price_mad": null,
+      "stock": null,
+      "image_url": null,
+      "publication_status": "draft",
+      "requires_label_and_claim_review": true
+    },
+    {
+      "id": "VT-062",
+      "slug": "solgar-calcium-magnesium-with-vitamin-d3",
+      "brand": "Solgar",
+      "commercial_name": "Calcium Magnesium with Vitamin D3",
+      "name": {
+        "ar": "الكالسيوم — Calcium Magnesium with Vitamin D3",
+        "fr": "Calcium — Calcium Magnesium with Vitamin D3",
+        "en": "Calcium Magnesium with Vitamin D3"
+      },
+      "category_id": "minerals",
+      "main_ingredient_group": {
+        "ar": "الكالسيوم",
+        "fr": "Calcium",
+        "en": "Calcium"
+      },
+      "ingredient_label_hint": "Calcium Magnesium with Vitamin D3",
+      "full_ingredients": null,
+      "benefits": {
+        "ar": "يدعم العظام والأسنان",
+        "fr": "Soutient les os et les dents",
+        "en": "Supports bones and teeth"
+      },
+      "warnings": {
+        "ar": "قد يتداخل مع امتصاص بعض الأدوية",
+        "fr": "Peut interférer avec certains médicaments",
+        "en": "May interfere with absorption of some medicines"
+      },
+      "source": {
+        "manufacturer_catalog": "https://www.solgar.com/solgar-products?format=jelly-beans",
+        "product_url": null,
+        "evidence_reference": "https://ods.od.nih.gov/factsheets/list-all/",
+        "verification": "catalog_listed"
+      },
+      "price_mad": null,
+      "stock": null,
+      "image_url": null,
+      "publication_status": "draft",
+      "requires_label_and_claim_review": true
+    },
+    {
+      "id": "VT-063",
+      "slug": "solgar-omega-3-6-9-1300-mg",
+      "brand": "Solgar",
+      "commercial_name": "Omega 3-6-9 1300 mg",
+      "name": {
+        "ar": "أحماض أوميغا الدهنية — Omega 3-6-9 1300 mg",
+        "fr": "Acides gras oméga — Omega 3-6-9 1300 mg",
+        "en": "Omega 3-6-9 1300 mg"
+      },
+      "category_id": "heart",
+      "main_ingredient_group": {
+        "ar": "أحماض أوميغا الدهنية",
+        "fr": "Acides gras oméga",
+        "en": "Omega fatty acids"
+      },
+      "ingredient_label_hint": "Omega 3-6-9 1300 mg",
+      "full_ingredients": null,
+      "benefits": {
+        "ar": "توفر أحماضا دهنية غذائية",
+        "fr": "Apportent des acides gras alimentaires",
+        "en": "Provide dietary fatty acids"
+      },
+      "warnings": {
+        "ar": "راجع الطبيب مع مضادات التخثر والجرعات العالية",
+        "fr": "Avis médical avec anticoagulants et fortes doses",
+        "en": "Seek advice with anticoagulants and high doses"
+      },
+      "source": {
+        "manufacturer_catalog": "https://www.solgar.com/solgar-products?format=jelly-beans",
+        "product_url": null,
+        "evidence_reference": "https://ods.od.nih.gov/factsheets/list-all/",
+        "verification": "catalog_listed"
+      },
+      "price_mad": null,
+      "stock": null,
+      "image_url": null,
+      "publication_status": "draft",
+      "requires_label_and_claim_review": true
+    },
+    {
+      "id": "VT-064",
+      "slug": "solgar-yeast-free-selenium-100-mcg",
+      "brand": "Solgar",
+      "commercial_name": "Yeast-Free Selenium 100 mcg",
+      "name": {
+        "ar": "السيلينيوم — Yeast-Free Selenium 100 mcg",
+        "fr": "Sélénium — Yeast-Free Selenium 100 mcg",
+        "en": "Yeast-Free Selenium 100 mcg"
+      },
+      "category_id": "minerals",
+      "main_ingredient_group": {
+        "ar": "السيلينيوم",
+        "fr": "Sélénium",
+        "en": "Selenium"
+      },
+      "ingredient_label_hint": "Yeast-Free Selenium 100 mcg",
+      "full_ingredients": null,
+      "benefits": {
+        "ar": "يدعم وظائف الغدة الدرقية",
+        "fr": "Soutient la fonction thyroïdienne",
+        "en": "Supports thyroid function"
+      },
+      "warnings": {
+        "ar": "الإفراط سام",
+        "fr": "Un excès est toxique",
+        "en": "Excess is toxic"
+      },
+      "source": {
+        "manufacturer_catalog": "https://www.solgar.com/solgar-products?format=jelly-beans",
+        "product_url": null,
+        "evidence_reference": "https://ods.od.nih.gov/factsheets/list-all/",
+        "verification": "catalog_listed"
+      },
+      "price_mad": null,
+      "stock": null,
+      "image_url": null,
+      "publication_status": "draft",
+      "requires_label_and_claim_review": true
+    },
+    {
+      "id": "VT-065",
+      "slug": "solgar-glucosamine-hyaluronic-acid-chondroitin-msm",
+      "brand": "Solgar",
+      "commercial_name": "Glucosamine Hyaluronic Acid Chondroitin MSM",
+      "name": {
+        "ar": "مكونات دعم المفاصل — Glucosamine Hyaluronic Acid Chondroitin MSM",
+        "fr": "Ingrédients articulaires — Glucosamine Hyaluronic Acid Chondroitin MSM",
+        "en": "Glucosamine Hyaluronic Acid Chondroitin MSM"
+      },
+      "category_id": "joints",
+      "main_ingredient_group": {
+        "ar": "مكونات دعم المفاصل",
+        "fr": "Ingrédients articulaires",
+        "en": "Joint support ingredients"
+      },
+      "ingredient_label_hint": "Glucosamine Hyaluronic Acid Chondroitin MSM",
+      "full_ingredients": null,
+      "benefits": {
+        "ar": "الأدلة على تخفيف أعراض المفاصل متفاوتة",
+        "fr": "Les preuves concernant les symptômes articulaires sont variables",
+        "en": "Evidence for joint symptom relief is mixed"
+      },
+      "warnings": {
+        "ar": "تحقق من الحساسية والتداخل مع الوارفارين",
+        "fr": "Vérifier allergies et interaction avec la warfarine",
+        "en": "Check allergies and warfarin interaction"
+      },
+      "source": {
+        "manufacturer_catalog": "https://www.solgar.com/solgar-products?format=jelly-beans",
+        "product_url": null,
+        "evidence_reference": "https://ods.od.nih.gov/factsheets/list-all/",
+        "verification": "catalog_listed"
+      },
+      "price_mad": null,
+      "stock": null,
+      "image_url": null,
+      "publication_status": "draft",
+      "requires_label_and_claim_review": true
+    },
+    {
+      "id": "VT-066",
+      "slug": "solgar-liquid-calcium-magnesium-citrate-with-vitamin-d3-strawberry",
+      "brand": "Solgar",
+      "commercial_name": "Liquid Calcium Magnesium Citrate with Vitamin D3 Strawberry",
+      "name": {
+        "ar": "الكالسيوم — Liquid Calcium Magnesium Citrate with Vitamin D3 Strawberry",
+        "fr": "Calcium — Liquid Calcium Magnesium Citrate with Vitamin D3 Strawberry",
+        "en": "Liquid Calcium Magnesium Citrate with Vitamin D3 Strawberry"
+      },
+      "category_id": "minerals",
+      "main_ingredient_group": {
+        "ar": "الكالسيوم",
+        "fr": "Calcium",
+        "en": "Calcium"
+      },
+      "ingredient_label_hint": "Liquid Calcium Magnesium Citrate with Vitamin D3 Strawberry",
+      "full_ingredients": null,
+      "benefits": {
+        "ar": "يدعم العظام والأسنان",
+        "fr": "Soutient les os et les dents",
+        "en": "Supports bones and teeth"
+      },
+      "warnings": {
+        "ar": "قد يتداخل مع امتصاص بعض الأدوية",
+        "fr": "Peut interférer avec certains médicaments",
+        "en": "May interfere with absorption of some medicines"
+      },
+      "source": {
+        "manufacturer_catalog": "https://www.solgar.com/solgar-products?format=jelly-beans",
+        "product_url": null,
+        "evidence_reference": "https://ods.od.nih.gov/factsheets/list-all/",
+        "verification": "catalog_listed"
+      },
+      "price_mad": null,
+      "stock": null,
+      "image_url": null,
+      "publication_status": "draft",
+      "requires_label_and_claim_review": true
+    },
+    {
+      "id": "VT-067",
+      "slug": "solgar-methylcobalamin-vitamin-b12-5000-mcg",
+      "brand": "Solgar",
+      "commercial_name": "Methylcobalamin Vitamin B12 5000 mcg",
+      "name": {
+        "ar": "فيتامين ب12 — Methylcobalamin Vitamin B12 5000 mcg",
+        "fr": "Vitamine B12 — Methylcobalamin Vitamin B12 5000 mcg",
+        "en": "Methylcobalamin Vitamin B12 5000 mcg"
+      },
+      "category_id": "vitamins",
+      "main_ingredient_group": {
+        "ar": "فيتامين ب12",
+        "fr": "Vitamine B12",
+        "en": "Vitamin B12"
+      },
+      "ingredient_label_hint": "Methylcobalamin Vitamin B12 5000 mcg",
+      "full_ingredients": null,
+      "benefits": {
+        "ar": "يدعم الأعصاب وتكوين خلايا الدم",
+        "fr": "Soutient les nerfs et la formation des cellules sanguines",
+        "en": "Supports nerve function and blood cell formation"
+      },
+      "warnings": {
+        "ar": "لا يغني عن تشخيص سبب النقص",
+        "fr": "Ne remplace pas le diagnostic de la carence",
+        "en": "Does not replace diagnosis of deficiency"
+      },
+      "source": {
+        "manufacturer_catalog": "https://www.solgar.com/solgar-products?format=jelly-beans",
+        "product_url": null,
+        "evidence_reference": "https://ods.od.nih.gov/factsheets/list-all/",
+        "verification": "catalog_listed"
+      },
+      "price_mad": null,
+      "stock": null,
+      "image_url": null,
+      "publication_status": "draft",
+      "requires_label_and_claim_review": true
+    },
+    {
+      "id": "VT-068",
+      "slug": "now-foods-adam-men-s-multiple-vitamin-softgels",
+      "brand": "NOW Foods",
+      "commercial_name": "ADAM Men's Multiple Vitamin Softgels",
+      "name": {
+        "ar": "فيتامينات متعددة — ADAM Men's Multiple Vitamin Softgels",
+        "fr": "Multivitamines — ADAM Men's Multiple Vitamin Softgels",
+        "en": "ADAM Men's Multiple Vitamin Softgels"
+      },
+      "category_id": "vitamins",
+      "main_ingredient_group": {
+        "ar": "فيتامينات متعددة",
+        "fr": "Multivitamines",
+        "en": "Multivitamins"
+      },
+      "ingredient_label_hint": "ADAM Men's Multiple Vitamin Softgels",
+      "full_ingredients": null,
+      "benefits": {
+        "ar": "تساعد في سد بعض الفجوات الغذائية",
+        "fr": "Aident à combler certains apports insuffisants",
+        "en": "May help fill nutrient gaps"
+      },
+      "warnings": {
+        "ar": "تجنب تكرار المكونات مع مكملات أخرى",
+        "fr": "Éviter les doublons avec d’autres compléments",
+        "en": "Avoid duplicating nutrients with other supplements"
+      },
+      "source": {
+        "manufacturer_catalog": "https://www.nowfoods.com/products/supplements/category/vitamins",
+        "product_url": null,
+        "evidence_reference": "https://ods.od.nih.gov/factsheets/list-all/",
+        "verification": "catalog_listed"
+      },
+      "price_mad": null,
+      "stock": null,
+      "image_url": null,
+      "publication_status": "draft",
+      "requires_label_and_claim_review": true
+    },
+    {
+      "id": "VT-069",
+      "slug": "now-foods-adam-men-s-multiple-vitamin-tablets",
+      "brand": "NOW Foods",
+      "commercial_name": "ADAM Men's Multiple Vitamin Tablets",
+      "name": {
+        "ar": "فيتامينات متعددة — ADAM Men's Multiple Vitamin Tablets",
+        "fr": "Multivitamines — ADAM Men's Multiple Vitamin Tablets",
+        "en": "ADAM Men's Multiple Vitamin Tablets"
+      },
+      "category_id": "vitamins",
+      "main_ingredient_group": {
+        "ar": "فيتامينات متعددة",
+        "fr": "Multivitamines",
+        "en": "Multivitamins"
+      },
+      "ingredient_label_hint": "ADAM Men's Multiple Vitamin Tablets",
+      "full_ingredients": null,
+      "benefits": {
+        "ar": "تساعد في سد بعض الفجوات الغذائية",
+        "fr": "Aident à combler certains apports insuffisants",
+        "en": "May help fill nutrient gaps"
+      },
+      "warnings": {
+        "ar": "تجنب تكرار المكونات مع مكملات أخرى",
+        "fr": "Éviter les doublons avec d’autres compléments",
+        "en": "Avoid duplicating nutrients with other supplements"
+      },
+      "source": {
+        "manufacturer_catalog": "https://www.nowfoods.com/products/supplements/category/vitamins",
+        "product_url": null,
+        "evidence_reference": "https://ods.od.nih.gov/factsheets/list-all/",
+        "verification": "catalog_listed"
+      },
+      "price_mad": null,
+      "stock": null,
+      "image_url": null,
+      "publication_status": "draft",
+      "requires_label_and_claim_review": true
+    },
+    {
+      "id": "VT-070",
+      "slug": "now-foods-adam-men-s-multiple-vitamin-veg-capsules",
+      "brand": "NOW Foods",
+      "commercial_name": "ADAM Men's Multiple Vitamin Veg Capsules",
+      "name": {
+        "ar": "فيتامينات متعددة — ADAM Men's Multiple Vitamin Veg Capsules",
+        "fr": "Multivitamines — ADAM Men's Multiple Vitamin Veg Capsules",
+        "en": "ADAM Men's Multiple Vitamin Veg Capsules"
+      },
+      "category_id": "vitamins",
+      "main_ingredient_group": {
+        "ar": "فيتامينات متعددة",
+        "fr": "Multivitamines",
+        "en": "Multivitamins"
+      },
+      "ingredient_label_hint": "ADAM Men's Multiple Vitamin Veg Capsules",
+      "full_ingredients": null,
+      "benefits": {
+        "ar": "تساعد في سد بعض الفجوات الغذائية",
+        "fr": "Aident à combler certains apports insuffisants",
+        "en": "May help fill nutrient gaps"
+      },
+      "warnings": {
+        "ar": "تجنب تكرار المكونات مع مكملات أخرى",
+        "fr": "Éviter les doublons avec d’autres compléments",
+        "en": "Avoid duplicating nutrients with other supplements"
+      },
+      "source": {
+        "manufacturer_catalog": "https://www.nowfoods.com/products/supplements/category/vitamins",
+        "product_url": null,
+        "evidence_reference": "https://ods.od.nih.gov/factsheets/list-all/",
+        "verification": "catalog_listed"
+      },
+      "price_mad": null,
+      "stock": null,
+      "image_url": null,
+      "publication_status": "draft",
+      "requires_label_and_claim_review": true
+    },
+    {
+      "id": "VT-071",
+      "slug": "now-foods-advanced-gamma-e-complex",
+      "brand": "NOW Foods",
+      "commercial_name": "Advanced Gamma E Complex",
+      "name": {
+        "ar": "فيتامين هـ — Advanced Gamma E Complex",
+        "fr": "Vitamine E — Advanced Gamma E Complex",
+        "en": "Advanced Gamma E Complex"
+      },
+      "category_id": "vitamins",
+      "main_ingredient_group": {
+        "ar": "فيتامين هـ",
+        "fr": "Vitamine E",
+        "en": "Vitamin E"
+      },
+      "ingredient_label_hint": "Advanced Gamma E Complex",
+      "full_ingredients": null,
+      "benefits": {
+        "ar": "يساهم في حماية الخلايا من الأكسدة",
+        "fr": "Contribue à la protection antioxydante",
+        "en": "Supports antioxidant protection"
+      },
+      "warnings": {
+        "ar": "الجرعات العالية قد تزيد خطر النزيف",
+        "fr": "Les fortes doses peuvent augmenter le risque de saignement",
+        "en": "High doses may increase bleeding risk"
+      },
+      "source": {
+        "manufacturer_catalog": "https://www.nowfoods.com/products/supplements/category/vitamins",
+        "product_url": null,
+        "evidence_reference": "https://ods.od.nih.gov/factsheets/list-all/",
+        "verification": "catalog_listed"
+      },
+      "price_mad": null,
+      "stock": null,
+      "image_url": null,
+      "publication_status": "draft",
+      "requires_label_and_claim_review": true
+    },
+    {
+      "id": "VT-072",
+      "slug": "now-foods-alphasorb-c-500-mg",
+      "brand": "NOW Foods",
+      "commercial_name": "AlphaSorb-C 500 mg",
+      "name": {
+        "ar": "فيتامين ج — AlphaSorb-C 500 mg",
+        "fr": "Vitamine C — AlphaSorb-C 500 mg",
+        "en": "AlphaSorb-C 500 mg"
+      },
+      "category_id": "vitamins",
+      "main_ingredient_group": {
+        "ar": "فيتامين ج",
+        "fr": "Vitamine C",
+        "en": "Vitamin C"
+      },
+      "ingredient_label_hint": "AlphaSorb-C 500 mg",
+      "full_ingredients": null,
+      "benefits": {
+        "ar": "يدعم تكوين الكولاجين والمناعة",
+        "fr": "Contribue à la formation du collagène et à l’immunité",
+        "en": "Supports collagen formation and immune function"
+      },
+      "warnings": {
+        "ar": "الجرعات العالية قد تسبب اضطرابات هضمية؛ الحذر مع حصى الكلى",
+        "fr": "Les doses élevées peuvent causer des troubles digestifs; prudence en cas de calculs rénaux",
+        "en": "High doses may cause digestive upset; caution with kidney stones"
+      },
+      "source": {
+        "manufacturer_catalog": "https://www.nowfoods.com/products/supplements/category/vitamins",
+        "product_url": null,
+        "evidence_reference": "https://ods.od.nih.gov/factsheets/list-all/",
+        "verification": "catalog_listed"
+      },
+      "price_mad": null,
+      "stock": null,
+      "image_url": null,
+      "publication_status": "draft",
+      "requires_label_and_claim_review": true
+    },
+    {
+      "id": "VT-073",
+      "slug": "now-foods-ascorbyl-palmitate-500-mg",
+      "brand": "NOW Foods",
+      "commercial_name": "Ascorbyl Palmitate 500 mg",
+      "name": {
+        "ar": "فيتامين ج — Ascorbyl Palmitate 500 mg",
+        "fr": "Vitamine C — Ascorbyl Palmitate 500 mg",
+        "en": "Ascorbyl Palmitate 500 mg"
+      },
+      "category_id": "vitamins",
+      "main_ingredient_group": {
+        "ar": "فيتامين ج",
+        "fr": "Vitamine C",
+        "en": "Vitamin C"
+      },
+      "ingredient_label_hint": "Ascorbyl Palmitate 500 mg",
+      "full_ingredients": null,
+      "benefits": {
+        "ar": "يدعم تكوين الكولاجين والمناعة",
+        "fr": "Contribue à la formation du collagène et à l’immunité",
+        "en": "Supports collagen formation and immune function"
+      },
+      "warnings": {
+        "ar": "الجرعات العالية قد تسبب اضطرابات هضمية؛ الحذر مع حصى الكلى",
+        "fr": "Les doses élevées peuvent causer des troubles digestifs; prudence en cas de calculs rénaux",
+        "en": "High doses may cause digestive upset; caution with kidney stones"
+      },
+      "source": {
+        "manufacturer_catalog": "https://www.nowfoods.com/products/supplements/category/vitamins",
+        "product_url": null,
+        "evidence_reference": "https://ods.od.nih.gov/factsheets/list-all/",
+        "verification": "catalog_listed"
+      },
+      "price_mad": null,
+      "stock": null,
+      "image_url": null,
+      "publication_status": "draft",
+      "requires_label_and_claim_review": true
+    },
+    {
+      "id": "VT-074",
+      "slug": "now-foods-benfotiamine-300-mg",
+      "brand": "NOW Foods",
+      "commercial_name": "Benfotiamine 300 mg",
+      "name": {
+        "ar": "فيتامينات ب — Benfotiamine 300 mg",
+        "fr": "Vitamines B — Benfotiamine 300 mg",
+        "en": "Benfotiamine 300 mg"
+      },
+      "category_id": "vitamins",
+      "main_ingredient_group": {
+        "ar": "فيتامينات ب",
+        "fr": "Vitamines B",
+        "en": "B vitamins"
+      },
+      "ingredient_label_hint": "Benfotiamine 300 mg",
+      "full_ingredients": null,
+      "benefits": {
+        "ar": "تساهم في استقلاب الطاقة",
+        "fr": "Contribuent au métabolisme énergétique",
+        "en": "Support energy metabolism"
+      },
+      "warnings": {
+        "ar": "الإفراط المزمن في ب6 قد يضر الأعصاب",
+        "fr": "Un excès chronique de B6 peut léser les nerfs",
+        "en": "Chronic excess B6 may damage nerves"
+      },
+      "source": {
+        "manufacturer_catalog": "https://www.nowfoods.com/products/supplements/category/vitamins",
+        "product_url": null,
+        "evidence_reference": "https://ods.od.nih.gov/factsheets/list-all/",
+        "verification": "catalog_listed"
+      },
+      "price_mad": null,
+      "stock": null,
+      "image_url": null,
+      "publication_status": "draft",
+      "requires_label_and_claim_review": true
+    },
+    {
+      "id": "VT-075",
+      "slug": "now-foods-beta-carotene-7500-mcg",
+      "brand": "NOW Foods",
+      "commercial_name": "Beta Carotene 7500 mcg",
+      "name": {
+        "ar": "فيتامين أ — Beta Carotene 7500 mcg",
+        "fr": "Vitamine A — Beta Carotene 7500 mcg",
+        "en": "Beta Carotene 7500 mcg"
+      },
+      "category_id": "vitamins",
+      "main_ingredient_group": {
+        "ar": "فيتامين أ",
+        "fr": "Vitamine A",
+        "en": "Vitamin A"
+      },
+      "ingredient_label_hint": "Beta Carotene 7500 mcg",
+      "full_ingredients": null,
+      "benefits": {
+        "ar": "يدعم النظر والمناعة",
+        "fr": "Soutient la vision et l’immunité",
+        "en": "Supports vision and immunity"
+      },
+      "warnings": {
+        "ar": "تجنب الإفراط خصوصا أثناء الحمل",
+        "fr": "Éviter les excès, surtout pendant la grossesse",
+        "en": "Avoid excess, especially during pregnancy"
+      },
+      "source": {
+        "manufacturer_catalog": "https://www.nowfoods.com/products/supplements/category/vitamins",
+        "product_url": null,
+        "evidence_reference": "https://ods.od.nih.gov/factsheets/list-all/",
+        "verification": "catalog_listed"
+      },
+      "price_mad": null,
+      "stock": null,
+      "image_url": null,
+      "publication_status": "draft",
+      "requires_label_and_claim_review": true
+    },
+    {
+      "id": "VT-076",
+      "slug": "now-foods-biotin-10000-mcg",
+      "brand": "NOW Foods",
+      "commercial_name": "Biotin 10000 mcg",
+      "name": {
+        "ar": "البيوتين — Biotin 10000 mcg",
+        "fr": "Biotine — Biotin 10000 mcg",
+        "en": "Biotin 10000 mcg"
+      },
+      "category_id": "beauty",
+      "main_ingredient_group": {
+        "ar": "البيوتين",
+        "fr": "Biotine",
+        "en": "Biotin"
+      },
+      "ingredient_label_hint": "Biotin 10000 mcg",
+      "full_ingredients": null,
+      "benefits": {
+        "ar": "يساهم في استقلاب المغذيات",
+        "fr": "Contribue au métabolisme des nutriments",
+        "en": "Supports nutrient metabolism"
+      },
+      "warnings": {
+        "ar": "قد يشوش نتائج التحاليل المخبرية",
+        "fr": "Peut fausser les analyses biologiques",
+        "en": "May interfere with laboratory tests"
+      },
+      "source": {
+        "manufacturer_catalog": "https://www.nowfoods.com/products/supplements/category/vitamins",
+        "product_url": null,
+        "evidence_reference": "https://ods.od.nih.gov/factsheets/list-all/",
+        "verification": "catalog_listed"
+      },
+      "price_mad": null,
+      "stock": null,
+      "image_url": null,
+      "publication_status": "draft",
+      "requires_label_and_claim_review": true
+    },
+    {
+      "id": "VT-077",
+      "slug": "now-foods-biotin-1000-mcg",
+      "brand": "NOW Foods",
+      "commercial_name": "Biotin 1000 mcg",
+      "name": {
+        "ar": "البيوتين — Biotin 1000 mcg",
+        "fr": "Biotine — Biotin 1000 mcg",
+        "en": "Biotin 1000 mcg"
+      },
+      "category_id": "beauty",
+      "main_ingredient_group": {
+        "ar": "البيوتين",
+        "fr": "Biotine",
+        "en": "Biotin"
+      },
+      "ingredient_label_hint": "Biotin 1000 mcg",
+      "full_ingredients": null,
+      "benefits": {
+        "ar": "يساهم في استقلاب المغذيات",
+        "fr": "Contribue au métabolisme des nutriments",
+        "en": "Supports nutrient metabolism"
+      },
+      "warnings": {
+        "ar": "قد يشوش نتائج التحاليل المخبرية",
+        "fr": "Peut fausser les analyses biologiques",
+        "en": "May interfere with laboratory tests"
+      },
+      "source": {
+        "manufacturer_catalog": "https://www.nowfoods.com/products/supplements/category/vitamins",
+        "product_url": null,
+        "evidence_reference": "https://ods.od.nih.gov/factsheets/list-all/",
+        "verification": "catalog_listed"
+      },
+      "price_mad": null,
+      "stock": null,
+      "image_url": null,
+      "publication_status": "draft",
+      "requires_label_and_claim_review": true
+    },
+    {
+      "id": "VT-078",
+      "slug": "now-foods-biotin-5000-mcg",
+      "brand": "NOW Foods",
+      "commercial_name": "Biotin 5000 mcg",
+      "name": {
+        "ar": "البيوتين — Biotin 5000 mcg",
+        "fr": "Biotine — Biotin 5000 mcg",
+        "en": "Biotin 5000 mcg"
+      },
+      "category_id": "beauty",
+      "main_ingredient_group": {
+        "ar": "البيوتين",
+        "fr": "Biotine",
+        "en": "Biotin"
+      },
+      "ingredient_label_hint": "Biotin 5000 mcg",
+      "full_ingredients": null,
+      "benefits": {
+        "ar": "يساهم في استقلاب المغذيات",
+        "fr": "Contribue au métabolisme des nutriments",
+        "en": "Supports nutrient metabolism"
+      },
+      "warnings": {
+        "ar": "قد يشوش نتائج التحاليل المخبرية",
+        "fr": "Peut fausser les analyses biologiques",
+        "en": "May interfere with laboratory tests"
+      },
+      "source": {
+        "manufacturer_catalog": "https://www.nowfoods.com/products/supplements/category/vitamins",
+        "product_url": null,
+        "evidence_reference": "https://ods.od.nih.gov/factsheets/list-all/",
+        "verification": "catalog_listed"
+      },
+      "price_mad": null,
+      "stock": null,
+      "image_url": null,
+      "publication_status": "draft",
+      "requires_label_and_claim_review": true
+    },
+    {
+      "id": "VT-079",
+      "slug": "now-foods-c-1000-zinc-d-3",
+      "brand": "NOW Foods",
+      "commercial_name": "C-1000 Zinc & D-3",
+      "name": {
+        "ar": "فيتامين ج — C-1000 Zinc & D-3",
+        "fr": "Vitamine C — C-1000 Zinc & D-3",
+        "en": "C-1000 Zinc & D-3"
+      },
+      "category_id": "vitamins",
+      "main_ingredient_group": {
+        "ar": "فيتامين ج",
+        "fr": "Vitamine C",
+        "en": "Vitamin C"
+      },
+      "ingredient_label_hint": "C-1000 Zinc & D-3",
+      "full_ingredients": null,
+      "benefits": {
+        "ar": "يدعم تكوين الكولاجين والمناعة",
+        "fr": "Contribue à la formation du collagène et à l’immunité",
+        "en": "Supports collagen formation and immune function"
+      },
+      "warnings": {
+        "ar": "الجرعات العالية قد تسبب اضطرابات هضمية؛ الحذر مع حصى الكلى",
+        "fr": "Les doses élevées peuvent causer des troubles digestifs; prudence en cas de calculs rénaux",
+        "en": "High doses may cause digestive upset; caution with kidney stones"
+      },
+      "source": {
+        "manufacturer_catalog": "https://www.nowfoods.com/products/supplements/category/vitamins",
+        "product_url": null,
+        "evidence_reference": "https://ods.od.nih.gov/factsheets/list-all/",
+        "verification": "catalog_listed"
+      },
+      "price_mad": null,
+      "stock": null,
+      "image_url": null,
+      "publication_status": "draft",
+      "requires_label_and_claim_review": true
+    },
+    {
+      "id": "VT-080",
+      "slug": "now-foods-5-htp-100-mg-chewables",
+      "brand": "NOW Foods",
+      "commercial_name": "5-HTP 100 mg Chewables",
+      "name": {
+        "ar": "حمض أميني — 5-HTP 100 mg Chewables",
+        "fr": "Acide aminé — 5-HTP 100 mg Chewables",
+        "en": "5-HTP 100 mg Chewables"
+      },
+      "category_id": "sports",
+      "main_ingredient_group": {
+        "ar": "حمض أميني",
+        "fr": "Acide aminé",
+        "en": "Amino acid"
+      },
+      "ingredient_label_hint": "5-HTP 100 mg Chewables",
+      "full_ingredients": null,
+      "benefits": {
+        "ar": "يوفر مركبا مشاركا في وظائف الجسم؛ الفائدة الإضافية غير مؤكدة",
+        "fr": "Apporte un composé impliqué dans les fonctions corporelles; bénéfice supplémentaire incertain",
+        "en": "Provides a compound involved in body functions; supplemental benefit uncertain"
+      },
+      "warnings": {
+        "ar": "لا يجمع مع أدوية السيروتونين دون إشراف طبي",
+        "fr": "Ne pas associer aux médicaments sérotoninergiques sans avis médical",
+        "en": "Do not combine with serotonergic medicines without medical supervision"
+      },
+      "source": {
+        "manufacturer_catalog": "https://www.nowfoods.com/products/supplements/category/amino-acids",
+        "product_url": null,
+        "evidence_reference": "https://ods.od.nih.gov/factsheets/list-all/",
+        "verification": "catalog_listed"
+      },
+      "price_mad": null,
+      "stock": null,
+      "image_url": null,
+      "publication_status": "draft",
+      "requires_label_and_claim_review": true
+    },
+    {
+      "id": "VT-081",
+      "slug": "now-foods-5-htp-100-mg-veg-capsules",
+      "brand": "NOW Foods",
+      "commercial_name": "5-HTP 100 mg Veg Capsules",
+      "name": {
+        "ar": "حمض أميني — 5-HTP 100 mg Veg Capsules",
+        "fr": "Acide aminé — 5-HTP 100 mg Veg Capsules",
+        "en": "5-HTP 100 mg Veg Capsules"
+      },
+      "category_id": "sports",
+      "main_ingredient_group": {
+        "ar": "حمض أميني",
+        "fr": "Acide aminé",
+        "en": "Amino acid"
+      },
+      "ingredient_label_hint": "5-HTP 100 mg Veg Capsules",
+      "full_ingredients": null,
+      "benefits": {
+        "ar": "يوفر مركبا مشاركا في وظائف الجسم؛ الفائدة الإضافية غير مؤكدة",
+        "fr": "Apporte un composé impliqué dans les fonctions corporelles; bénéfice supplémentaire incertain",
+        "en": "Provides a compound involved in body functions; supplemental benefit uncertain"
+      },
+      "warnings": {
+        "ar": "لا يجمع مع أدوية السيروتونين دون إشراف طبي",
+        "fr": "Ne pas associer aux médicaments sérotoninergiques sans avis médical",
+        "en": "Do not combine with serotonergic medicines without medical supervision"
+      },
+      "source": {
+        "manufacturer_catalog": "https://www.nowfoods.com/products/supplements/category/amino-acids",
+        "product_url": null,
+        "evidence_reference": "https://ods.od.nih.gov/factsheets/list-all/",
+        "verification": "catalog_listed"
+      },
+      "price_mad": null,
+      "stock": null,
+      "image_url": null,
+      "publication_status": "draft",
+      "requires_label_and_claim_review": true
+    },
+    {
+      "id": "VT-082",
+      "slug": "now-foods-5-htp-50-mg-veg-capsules",
+      "brand": "NOW Foods",
+      "commercial_name": "5-HTP 50 mg Veg Capsules",
+      "name": {
+        "ar": "حمض أميني — 5-HTP 50 mg Veg Capsules",
+        "fr": "Acide aminé — 5-HTP 50 mg Veg Capsules",
+        "en": "5-HTP 50 mg Veg Capsules"
+      },
+      "category_id": "sports",
+      "main_ingredient_group": {
+        "ar": "حمض أميني",
+        "fr": "Acide aminé",
+        "en": "Amino acid"
+      },
+      "ingredient_label_hint": "5-HTP 50 mg Veg Capsules",
+      "full_ingredients": null,
+      "benefits": {
+        "ar": "يوفر مركبا مشاركا في وظائف الجسم؛ الفائدة الإضافية غير مؤكدة",
+        "fr": "Apporte un composé impliqué dans les fonctions corporelles; bénéfice supplémentaire incertain",
+        "en": "Provides a compound involved in body functions; supplemental benefit uncertain"
+      },
+      "warnings": {
+        "ar": "لا يجمع مع أدوية السيروتونين دون إشراف طبي",
+        "fr": "Ne pas associer aux médicaments sérotoninergiques sans avis médical",
+        "en": "Do not combine with serotonergic medicines without medical supervision"
+      },
+      "source": {
+        "manufacturer_catalog": "https://www.nowfoods.com/products/supplements/category/amino-acids",
+        "product_url": null,
+        "evidence_reference": "https://ods.od.nih.gov/factsheets/list-all/",
+        "verification": "catalog_listed"
+      },
+      "price_mad": null,
+      "stock": null,
+      "image_url": null,
+      "publication_status": "draft",
+      "requires_label_and_claim_review": true
+    },
+    {
+      "id": "VT-083",
+      "slug": "now-foods-5-htp-double-strength-200-mg",
+      "brand": "NOW Foods",
+      "commercial_name": "5-HTP Double Strength 200 mg",
+      "name": {
+        "ar": "حمض أميني — 5-HTP Double Strength 200 mg",
+        "fr": "Acide aminé — 5-HTP Double Strength 200 mg",
+        "en": "5-HTP Double Strength 200 mg"
+      },
+      "category_id": "sports",
+      "main_ingredient_group": {
+        "ar": "حمض أميني",
+        "fr": "Acide aminé",
+        "en": "Amino acid"
+      },
+      "ingredient_label_hint": "5-HTP Double Strength 200 mg",
+      "full_ingredients": null,
+      "benefits": {
+        "ar": "يوفر مركبا مشاركا في وظائف الجسم؛ الفائدة الإضافية غير مؤكدة",
+        "fr": "Apporte un composé impliqué dans les fonctions corporelles; bénéfice supplémentaire incertain",
+        "en": "Provides a compound involved in body functions; supplemental benefit uncertain"
+      },
+      "warnings": {
+        "ar": "لا يجمع مع أدوية السيروتونين دون إشراف طبي",
+        "fr": "Ne pas associer aux médicaments sérotoninergiques sans avis médical",
+        "en": "Do not combine with serotonergic medicines without medical supervision"
+      },
+      "source": {
+        "manufacturer_catalog": "https://www.nowfoods.com/products/supplements/category/amino-acids",
+        "product_url": null,
+        "evidence_reference": "https://ods.od.nih.gov/factsheets/list-all/",
+        "verification": "catalog_listed"
+      },
+      "price_mad": null,
+      "stock": null,
+      "image_url": null,
+      "publication_status": "draft",
+      "requires_label_and_claim_review": true
+    },
+    {
+      "id": "VT-084",
+      "slug": "now-foods-acetyl-l-carnitine-500-mg",
+      "brand": "NOW Foods",
+      "commercial_name": "Acetyl-L-Carnitine 500 mg",
+      "name": {
+        "ar": "حمض أميني — Acetyl-L-Carnitine 500 mg",
+        "fr": "Acide aminé — Acetyl-L-Carnitine 500 mg",
+        "en": "Acetyl-L-Carnitine 500 mg"
+      },
+      "category_id": "sports",
+      "main_ingredient_group": {
+        "ar": "حمض أميني",
+        "fr": "Acide aminé",
+        "en": "Amino acid"
+      },
+      "ingredient_label_hint": "Acetyl-L-Carnitine 500 mg",
+      "full_ingredients": null,
+      "benefits": {
+        "ar": "يوفر مركبا مشاركا في وظائف الجسم؛ الفائدة الإضافية غير مؤكدة",
+        "fr": "Apporte un composé impliqué dans les fonctions corporelles; bénéfice supplémentaire incertain",
+        "en": "Provides a compound involved in body functions; supplemental benefit uncertain"
+      },
+      "warnings": {
+        "ar": "راجع مختصا عند استعمال الأدوية أو مرض الكلى",
+        "fr": "Consulter en cas de médicaments ou maladie rénale",
+        "en": "Seek advice with medicines or kidney disease"
+      },
+      "source": {
+        "manufacturer_catalog": "https://www.nowfoods.com/products/supplements/category/amino-acids",
+        "product_url": null,
+        "evidence_reference": "https://ods.od.nih.gov/factsheets/list-all/",
+        "verification": "catalog_listed"
+      },
+      "price_mad": null,
+      "stock": null,
+      "image_url": null,
+      "publication_status": "draft",
+      "requires_label_and_claim_review": true
+    },
+    {
+      "id": "VT-085",
+      "slug": "now-foods-acetyl-l-carnitine-750-mg",
+      "brand": "NOW Foods",
+      "commercial_name": "Acetyl-L-Carnitine 750 mg",
+      "name": {
+        "ar": "حمض أميني — Acetyl-L-Carnitine 750 mg",
+        "fr": "Acide aminé — Acetyl-L-Carnitine 750 mg",
+        "en": "Acetyl-L-Carnitine 750 mg"
+      },
+      "category_id": "sports",
+      "main_ingredient_group": {
+        "ar": "حمض أميني",
+        "fr": "Acide aminé",
+        "en": "Amino acid"
+      },
+      "ingredient_label_hint": "Acetyl-L-Carnitine 750 mg",
+      "full_ingredients": null,
+      "benefits": {
+        "ar": "يوفر مركبا مشاركا في وظائف الجسم؛ الفائدة الإضافية غير مؤكدة",
+        "fr": "Apporte un composé impliqué dans les fonctions corporelles; bénéfice supplémentaire incertain",
+        "en": "Provides a compound involved in body functions; supplemental benefit uncertain"
+      },
+      "warnings": {
+        "ar": "راجع مختصا عند استعمال الأدوية أو مرض الكلى",
+        "fr": "Consulter en cas de médicaments ou maladie rénale",
+        "en": "Seek advice with medicines or kidney disease"
+      },
+      "source": {
+        "manufacturer_catalog": "https://www.nowfoods.com/products/supplements/category/amino-acids",
+        "product_url": null,
+        "evidence_reference": "https://ods.od.nih.gov/factsheets/list-all/",
+        "verification": "catalog_listed"
+      },
+      "price_mad": null,
+      "stock": null,
+      "image_url": null,
+      "publication_status": "draft",
+      "requires_label_and_claim_review": true
+    },
+    {
+      "id": "VT-086",
+      "slug": "now-foods-acetyl-l-carnitine-pure-powder",
+      "brand": "NOW Foods",
+      "commercial_name": "Acetyl-L-Carnitine Pure Powder",
+      "name": {
+        "ar": "حمض أميني — Acetyl-L-Carnitine Pure Powder",
+        "fr": "Acide aminé — Acetyl-L-Carnitine Pure Powder",
+        "en": "Acetyl-L-Carnitine Pure Powder"
+      },
+      "category_id": "sports",
+      "main_ingredient_group": {
+        "ar": "حمض أميني",
+        "fr": "Acide aminé",
+        "en": "Amino acid"
+      },
+      "ingredient_label_hint": "Acetyl-L-Carnitine Pure Powder",
+      "full_ingredients": null,
+      "benefits": {
+        "ar": "يوفر مركبا مشاركا في وظائف الجسم؛ الفائدة الإضافية غير مؤكدة",
+        "fr": "Apporte un composé impliqué dans les fonctions corporelles; bénéfice supplémentaire incertain",
+        "en": "Provides a compound involved in body functions; supplemental benefit uncertain"
+      },
+      "warnings": {
+        "ar": "راجع مختصا عند استعمال الأدوية أو مرض الكلى",
+        "fr": "Consulter en cas de médicaments ou maladie rénale",
+        "en": "Seek advice with medicines or kidney disease"
+      },
+      "source": {
+        "manufacturer_catalog": "https://www.nowfoods.com/products/supplements/category/amino-acids",
+        "product_url": null,
+        "evidence_reference": "https://ods.od.nih.gov/factsheets/list-all/",
+        "verification": "catalog_listed"
+      },
+      "price_mad": null,
+      "stock": null,
+      "image_url": null,
+      "publication_status": "draft",
+      "requires_label_and_claim_review": true
+    },
+    {
+      "id": "VT-087",
+      "slug": "now-foods-gaba-500-mg",
+      "brand": "NOW Foods",
+      "commercial_name": "GABA 500 mg",
+      "name": {
+        "ar": "حمض أميني — GABA 500 mg",
+        "fr": "Acide aminé — GABA 500 mg",
+        "en": "GABA 500 mg"
+      },
+      "category_id": "sports",
+      "main_ingredient_group": {
+        "ar": "حمض أميني",
+        "fr": "Acide aminé",
+        "en": "Amino acid"
+      },
+      "ingredient_label_hint": "GABA 500 mg",
+      "full_ingredients": null,
+      "benefits": {
+        "ar": "يوفر مركبا مشاركا في وظائف الجسم؛ الفائدة الإضافية غير مؤكدة",
+        "fr": "Apporte un composé impliqué dans les fonctions corporelles; bénéfice supplémentaire incertain",
+        "en": "Provides a compound involved in body functions; supplemental benefit uncertain"
+      },
+      "warnings": {
+        "ar": "راجع مختصا عند استعمال الأدوية أو مرض الكلى",
+        "fr": "Consulter en cas de médicaments ou maladie rénale",
+        "en": "Seek advice with medicines or kidney disease"
+      },
+      "source": {
+        "manufacturer_catalog": "https://www.nowfoods.com/products/supplements/category/amino-acids",
+        "product_url": null,
+        "evidence_reference": "https://ods.od.nih.gov/factsheets/list-all/",
+        "verification": "catalog_listed"
+      },
+      "price_mad": null,
+      "stock": null,
+      "image_url": null,
+      "publication_status": "draft",
+      "requires_label_and_claim_review": true
+    },
+    {
+      "id": "VT-088",
+      "slug": "now-foods-gaba-750-mg",
+      "brand": "NOW Foods",
+      "commercial_name": "GABA 750 mg",
+      "name": {
+        "ar": "حمض أميني — GABA 750 mg",
+        "fr": "Acide aminé — GABA 750 mg",
+        "en": "GABA 750 mg"
+      },
+      "category_id": "sports",
+      "main_ingredient_group": {
+        "ar": "حمض أميني",
+        "fr": "Acide aminé",
+        "en": "Amino acid"
+      },
+      "ingredient_label_hint": "GABA 750 mg",
+      "full_ingredients": null,
+      "benefits": {
+        "ar": "يوفر مركبا مشاركا في وظائف الجسم؛ الفائدة الإضافية غير مؤكدة",
+        "fr": "Apporte un composé impliqué dans les fonctions corporelles; bénéfice supplémentaire incertain",
+        "en": "Provides a compound involved in body functions; supplemental benefit uncertain"
+      },
+      "warnings": {
+        "ar": "راجع مختصا عند استعمال الأدوية أو مرض الكلى",
+        "fr": "Consulter en cas de médicaments ou maladie rénale",
+        "en": "Seek advice with medicines or kidney disease"
+      },
+      "source": {
+        "manufacturer_catalog": "https://www.nowfoods.com/products/supplements/category/amino-acids",
+        "product_url": null,
+        "evidence_reference": "https://ods.od.nih.gov/factsheets/list-all/",
+        "verification": "catalog_listed"
+      },
+      "price_mad": null,
+      "stock": null,
+      "image_url": null,
+      "publication_status": "draft",
+      "requires_label_and_claim_review": true
+    },
+    {
+      "id": "VT-089",
+      "slug": "now-foods-gaba-orange-flavor-chewable-tablets",
+      "brand": "NOW Foods",
+      "commercial_name": "GABA Orange Flavor Chewable Tablets",
+      "name": {
+        "ar": "حمض أميني — GABA Orange Flavor Chewable Tablets",
+        "fr": "Acide aminé — GABA Orange Flavor Chewable Tablets",
+        "en": "GABA Orange Flavor Chewable Tablets"
+      },
+      "category_id": "sports",
+      "main_ingredient_group": {
+        "ar": "حمض أميني",
+        "fr": "Acide aminé",
+        "en": "Amino acid"
+      },
+      "ingredient_label_hint": "GABA Orange Flavor Chewable Tablets",
+      "full_ingredients": null,
+      "benefits": {
+        "ar": "يوفر مركبا مشاركا في وظائف الجسم؛ الفائدة الإضافية غير مؤكدة",
+        "fr": "Apporte un composé impliqué dans les fonctions corporelles; bénéfice supplémentaire incertain",
+        "en": "Provides a compound involved in body functions; supplemental benefit uncertain"
+      },
+      "warnings": {
+        "ar": "راجع مختصا عند استعمال الأدوية أو مرض الكلى",
+        "fr": "Consulter en cas de médicaments ou maladie rénale",
+        "en": "Seek advice with medicines or kidney disease"
+      },
+      "source": {
+        "manufacturer_catalog": "https://www.nowfoods.com/products/supplements/category/amino-acids",
+        "product_url": null,
+        "evidence_reference": "https://ods.od.nih.gov/factsheets/list-all/",
+        "verification": "catalog_listed"
+      },
+      "price_mad": null,
+      "stock": null,
+      "image_url": null,
+      "publication_status": "draft",
+      "requires_label_and_claim_review": true
+    },
+    {
+      "id": "VT-090",
+      "slug": "now-foods-gaba-powder",
+      "brand": "NOW Foods",
+      "commercial_name": "GABA Powder",
+      "name": {
+        "ar": "حمض أميني — GABA Powder",
+        "fr": "Acide aminé — GABA Powder",
+        "en": "GABA Powder"
+      },
+      "category_id": "sports",
+      "main_ingredient_group": {
+        "ar": "حمض أميني",
+        "fr": "Acide aminé",
+        "en": "Amino acid"
+      },
+      "ingredient_label_hint": "GABA Powder",
+      "full_ingredients": null,
+      "benefits": {
+        "ar": "يوفر مركبا مشاركا في وظائف الجسم؛ الفائدة الإضافية غير مؤكدة",
+        "fr": "Apporte un composé impliqué dans les fonctions corporelles; bénéfice supplémentaire incertain",
+        "en": "Provides a compound involved in body functions; supplemental benefit uncertain"
+      },
+      "warnings": {
+        "ar": "راجع مختصا عند استعمال الأدوية أو مرض الكلى",
+        "fr": "Consulter en cas de médicaments ou maladie rénale",
+        "en": "Seek advice with medicines or kidney disease"
+      },
+      "source": {
+        "manufacturer_catalog": "https://www.nowfoods.com/products/supplements/category/amino-acids",
+        "product_url": null,
+        "evidence_reference": "https://ods.od.nih.gov/factsheets/list-all/",
+        "verification": "catalog_listed"
+      },
+      "price_mad": null,
+      "stock": null,
+      "image_url": null,
+      "publication_status": "draft",
+      "requires_label_and_claim_review": true
+    },
+    {
+      "id": "VT-091",
+      "slug": "now-foods-glutathione-250-mg",
+      "brand": "NOW Foods",
+      "commercial_name": "Glutathione 250 mg",
+      "name": {
+        "ar": "مكونات حسب الملصق — Glutathione 250 mg",
+        "fr": "Ingrédients selon étiquette — Glutathione 250 mg",
+        "en": "Glutathione 250 mg"
+      },
+      "category_id": "wellness",
+      "main_ingredient_group": {
+        "ar": "مكونات حسب الملصق",
+        "fr": "Ingrédients selon étiquette",
+        "en": "Ingredients per label"
+      },
+      "ingredient_label_hint": "Glutathione 250 mg",
+      "full_ingredients": null,
+      "benefits": {
+        "ar": "لا توجد فائدة محددة معتمدة في هذا الكتالوج",
+        "fr": "Aucun bénéfice spécifique validé dans ce catalogue",
+        "en": "No specific benefit approved in this catalog"
+      },
+      "warnings": {
+        "ar": "تجب مراجعة التركيبة والتحذيرات قبل البيع",
+        "fr": "Vérifier la composition et les précautions avant vente",
+        "en": "Review formula and warnings before sale"
+      },
+      "source": {
+        "manufacturer_catalog": "https://www.nowfoods.com/products/supplements/category/amino-acids",
+        "product_url": null,
+        "evidence_reference": "https://ods.od.nih.gov/factsheets/list-all/",
+        "verification": "catalog_listed"
+      },
+      "price_mad": null,
+      "stock": null,
+      "image_url": null,
+      "publication_status": "draft",
+      "requires_label_and_claim_review": true
+    },
+    {
+      "id": "VT-092",
+      "slug": "now-foods-8-billion-acidophilus-bifidus",
+      "brand": "NOW Foods",
+      "commercial_name": "8 Billion Acidophilus & Bifidus",
+      "name": {
+        "ar": "بكتيريا نافعة — 8 Billion Acidophilus & Bifidus",
+        "fr": "Probiotiques — 8 Billion Acidophilus & Bifidus",
+        "en": "8 Billion Acidophilus & Bifidus"
+      },
+      "category_id": "digestion",
+      "main_ingredient_group": {
+        "ar": "بكتيريا نافعة",
+        "fr": "Probiotiques",
+        "en": "Probiotics"
+      },
+      "ingredient_label_hint": "8 Billion Acidophilus & Bifidus",
+      "full_ingredients": null,
+      "benefits": {
+        "ar": "الفائدة الهضمية تعتمد على السلالة",
+        "fr": "Les effets digestifs dépendent des souches",
+        "en": "Digestive benefits depend on strain"
+      },
+      "warnings": {
+        "ar": "الحذر عند ضعف المناعة الشديد",
+        "fr": "Prudence en cas d’immunodépression sévère",
+        "en": "Caution with severe immunosuppression"
+      },
+      "source": {
+        "manufacturer_catalog": "https://www.nowfoods.com/products/supplements/all-products",
+        "product_url": null,
+        "evidence_reference": "https://ods.od.nih.gov/factsheets/list-all/",
+        "verification": "catalog_listed"
+      },
+      "price_mad": null,
+      "stock": null,
+      "image_url": null,
+      "publication_status": "draft",
+      "requires_label_and_claim_review": true
+    },
+    {
+      "id": "VT-093",
+      "slug": "now-foods-acacia-fiber-organic-powder",
+      "brand": "NOW Foods",
+      "commercial_name": "Acacia Fiber Organic Powder",
+      "name": {
+        "ar": "ألياف غذائية — Acacia Fiber Organic Powder",
+        "fr": "Fibres alimentaires — Acacia Fiber Organic Powder",
+        "en": "Acacia Fiber Organic Powder"
+      },
+      "category_id": "digestion",
+      "main_ingredient_group": {
+        "ar": "ألياف غذائية",
+        "fr": "Fibres alimentaires",
+        "en": "Dietary fiber"
+      },
+      "ingredient_label_hint": "Acacia Fiber Organic Powder",
+      "full_ingredients": null,
+      "benefits": {
+        "ar": "قد تدعم انتظام الإخراج",
+        "fr": "Peuvent favoriser le transit",
+        "en": "May support bowel regularity"
+      },
+      "warnings": {
+        "ar": "تناول مع ماء كاف وافصل عن الأدوية",
+        "fr": "Prendre avec assez d’eau et espacer des médicaments",
+        "en": "Take with adequate water and separate from medicines"
+      },
+      "source": {
+        "manufacturer_catalog": "https://www.nowfoods.com/products/supplements/all-products",
+        "product_url": null,
+        "evidence_reference": "https://ods.od.nih.gov/factsheets/list-all/",
+        "verification": "catalog_listed"
+      },
+      "price_mad": null,
+      "stock": null,
+      "image_url": null,
+      "publication_status": "draft",
+      "requires_label_and_claim_review": true
+    },
+    {
+      "id": "VT-094",
+      "slug": "now-foods-acai-500-mg",
+      "brand": "NOW Foods",
+      "commercial_name": "Acai 500 mg",
+      "name": {
+        "ar": "مستخلص نباتي — Acai 500 mg",
+        "fr": "Extrait végétal — Acai 500 mg",
+        "en": "Acai 500 mg"
+      },
+      "category_id": "herbs",
+      "main_ingredient_group": {
+        "ar": "مستخلص نباتي",
+        "fr": "Extrait végétal",
+        "en": "Botanical extract"
+      },
+      "ingredient_label_hint": "Acai 500 mg",
+      "full_ingredients": null,
+      "benefits": {
+        "ar": "الأدلة السريرية محدودة أو متفاوتة",
+        "fr": "Les preuves cliniques sont limitées ou variables",
+        "en": "Clinical evidence is limited or mixed"
+      },
+      "warnings": {
+        "ar": "راجع مختصا مع الأدوية أو الحمل أو أمراض الكبد",
+        "fr": "Consulter en cas de médicaments, grossesse ou maladie hépatique",
+        "en": "Seek advice with medicines, pregnancy or liver disease"
+      },
+      "source": {
+        "manufacturer_catalog": "https://www.nowfoods.com/products/supplements/all-products",
+        "product_url": null,
+        "evidence_reference": "https://ods.od.nih.gov/factsheets/list-all/",
+        "verification": "catalog_listed"
+      },
+      "price_mad": null,
+      "stock": null,
+      "image_url": null,
+      "publication_status": "draft",
+      "requires_label_and_claim_review": true
+    },
+    {
+      "id": "VT-095",
+      "slug": "now-foods-acai-liquid-concentrate",
+      "brand": "NOW Foods",
+      "commercial_name": "Acai Liquid Concentrate",
+      "name": {
+        "ar": "مستخلص نباتي — Acai Liquid Concentrate",
+        "fr": "Extrait végétal — Acai Liquid Concentrate",
+        "en": "Acai Liquid Concentrate"
+      },
+      "category_id": "herbs",
+      "main_ingredient_group": {
+        "ar": "مستخلص نباتي",
+        "fr": "Extrait végétal",
+        "en": "Botanical extract"
+      },
+      "ingredient_label_hint": "Acai Liquid Concentrate",
+      "full_ingredients": null,
+      "benefits": {
+        "ar": "الأدلة السريرية محدودة أو متفاوتة",
+        "fr": "Les preuves cliniques sont limitées ou variables",
+        "en": "Clinical evidence is limited or mixed"
+      },
+      "warnings": {
+        "ar": "راجع مختصا مع الأدوية أو الحمل أو أمراض الكبد",
+        "fr": "Consulter en cas de médicaments, grossesse ou maladie hépatique",
+        "en": "Seek advice with medicines, pregnancy or liver disease"
+      },
+      "source": {
+        "manufacturer_catalog": "https://www.nowfoods.com/products/supplements/all-products",
+        "product_url": null,
+        "evidence_reference": "https://ods.od.nih.gov/factsheets/list-all/",
+        "verification": "catalog_listed"
+      },
+      "price_mad": null,
+      "stock": null,
+      "image_url": null,
+      "publication_status": "draft",
+      "requires_label_and_claim_review": true
+    },
+    {
+      "id": "VT-096",
+      "slug": "thorne-magnesium-glycinate-90-servings",
+      "brand": "Thorne",
+      "commercial_name": "Magnesium Glycinate 90 Servings",
+      "name": {
+        "ar": "المغنيسيوم — Magnesium Glycinate 90 Servings",
+        "fr": "Magnésium — Magnesium Glycinate 90 Servings",
+        "en": "Magnesium Glycinate 90 Servings"
+      },
+      "category_id": "minerals",
+      "main_ingredient_group": {
+        "ar": "المغنيسيوم",
+        "fr": "Magnésium",
+        "en": "Magnesium"
+      },
+      "ingredient_label_hint": "Magnesium Glycinate 90 Servings",
+      "full_ingredients": null,
+      "benefits": {
+        "ar": "يدعم وظائف العضلات والأعصاب",
+        "fr": "Soutient les muscles et les nerfs",
+        "en": "Supports muscle and nerve function"
+      },
+      "warnings": {
+        "ar": "الحذر مع مرض الكلى؛ قد يسبب الإسهال",
+        "fr": "Prudence en cas de maladie rénale; diarrhée possible",
+        "en": "Caution with kidney disease; may cause diarrhea"
+      },
+      "source": {
+        "manufacturer_catalog": "https://www.thorne.com/products/by-ingredient/magnesium",
+        "product_url": null,
+        "evidence_reference": "https://ods.od.nih.gov/factsheets/list-all/",
+        "verification": "catalog_listed"
+      },
+      "price_mad": null,
+      "stock": null,
+      "image_url": null,
+      "publication_status": "draft",
+      "requires_label_and_claim_review": true
+    },
+    {
+      "id": "VT-097",
+      "slug": "thorne-magnesium-glycinate-180-servings",
+      "brand": "Thorne",
+      "commercial_name": "Magnesium Glycinate 180 Servings",
+      "name": {
+        "ar": "المغنيسيوم — Magnesium Glycinate 180 Servings",
+        "fr": "Magnésium — Magnesium Glycinate 180 Servings",
+        "en": "Magnesium Glycinate 180 Servings"
+      },
+      "category_id": "minerals",
+      "main_ingredient_group": {
+        "ar": "المغنيسيوم",
+        "fr": "Magnésium",
+        "en": "Magnesium"
+      },
+      "ingredient_label_hint": "Magnesium Glycinate 180 Servings",
+      "full_ingredients": null,
+      "benefits": {
+        "ar": "يدعم وظائف العضلات والأعصاب",
+        "fr": "Soutient les muscles et les nerfs",
+        "en": "Supports muscle and nerve function"
+      },
+      "warnings": {
+        "ar": "الحذر مع مرض الكلى؛ قد يسبب الإسهال",
+        "fr": "Prudence en cas de maladie rénale; diarrhée possible",
+        "en": "Caution with kidney disease; may cause diarrhea"
+      },
+      "source": {
+        "manufacturer_catalog": "https://www.thorne.com/products/by-ingredient/magnesium",
+        "product_url": null,
+        "evidence_reference": "https://ods.od.nih.gov/factsheets/list-all/",
+        "verification": "catalog_listed"
+      },
+      "price_mad": null,
+      "stock": null,
+      "image_url": null,
+      "publication_status": "draft",
+      "requires_label_and_claim_review": true
+    },
+    {
+      "id": "VT-098",
+      "slug": "thorne-creatine-90-servings",
+      "brand": "Thorne",
+      "commercial_name": "Creatine 90 Servings",
+      "name": {
+        "ar": "كرياتين — Creatine 90 Servings",
+        "fr": "Créatine — Creatine 90 Servings",
+        "en": "Creatine 90 Servings"
+      },
+      "category_id": "sports",
+      "main_ingredient_group": {
+        "ar": "كرياتين",
+        "fr": "Créatine",
+        "en": "Creatine"
+      },
+      "ingredient_label_hint": "Creatine 90 Servings",
+      "full_ingredients": null,
+      "benefits": {
+        "ar": "يدعم الأداء في الجهد القصير عالي الشدة",
+        "fr": "Soutient les efforts courts de haute intensité",
+        "en": "Supports short high-intensity exercise"
+      },
+      "warnings": {
+        "ar": "راجع مختصا عند استعمال الأدوية أو مرض الكلى",
+        "fr": "Consulter en cas de médicaments ou maladie rénale",
+        "en": "Seek advice with medicines or kidney disease"
+      },
+      "source": {
+        "manufacturer_catalog": "https://www.thorne.com/products",
+        "product_url": null,
+        "evidence_reference": "https://ods.od.nih.gov/factsheets/list-all/",
+        "verification": "catalog_listed"
+      },
+      "price_mad": null,
+      "stock": null,
+      "image_url": null,
+      "publication_status": "draft",
+      "requires_label_and_claim_review": true
+    },
+    {
+      "id": "VT-099",
+      "slug": "now-foods-maca-500-mg",
+      "brand": "NOW Foods",
+      "commercial_name": "Maca 500 mg",
+      "name": {
+        "ar": "الماكا — Maca 500 mg",
+        "fr": "Maca — Maca 500 mg",
+        "en": "Maca 500 mg"
+      },
+      "category_id": "sexual",
+      "main_ingredient_group": {
+        "ar": "الماكا",
+        "fr": "Maca",
+        "en": "Maca"
+      },
+      "ingredient_label_hint": "Maca 500 mg",
+      "full_ingredients": null,
+      "benefits": {
+        "ar": "الأدلة على تحسين الوظيفة الجنسية محدودة",
+        "fr": "Preuves limitées concernant la fonction sexuelle",
+        "en": "Evidence for sexual function is limited"
+      },
+      "warnings": {
+        "ar": "راجع مختصا مع الأدوية أو الحمل أو أمراض الكبد",
+        "fr": "Consulter en cas de médicaments, grossesse ou maladie hépatique",
+        "en": "Seek advice with medicines, pregnancy or liver disease"
+      },
+      "source": {
+        "manufacturer_catalog": "https://www.nowfoods.com/products/supplements",
+        "product_url": null,
+        "evidence_reference": "https://ods.od.nih.gov/factsheets/list-all/",
+        "verification": "pending_product_verification"
+      },
+      "price_mad": null,
+      "stock": null,
+      "image_url": null,
+      "publication_status": "draft",
+      "requires_label_and_claim_review": true
+    },
+    {
+      "id": "VT-100",
+      "slug": "now-foods-panax-ginseng-500-mg",
+      "brand": "NOW Foods",
+      "commercial_name": "Panax Ginseng 500 mg",
+      "name": {
+        "ar": "الجنسنغ الآسيوي — Panax Ginseng 500 mg",
+        "fr": "Ginseng asiatique — Panax Ginseng 500 mg",
+        "en": "Panax Ginseng 500 mg"
+      },
+      "category_id": "sexual",
+      "main_ingredient_group": {
+        "ar": "الجنسنغ الآسيوي",
+        "fr": "Ginseng asiatique",
+        "en": "Asian ginseng"
+      },
+      "ingredient_label_hint": "Panax Ginseng 500 mg",
+      "full_ingredients": null,
+      "benefits": {
+        "ar": "الأدلة على تحسين الوظيفة الجنسية محدودة",
+        "fr": "Preuves limitées concernant la fonction sexuelle",
+        "en": "Evidence for sexual function is limited"
+      },
+      "warnings": {
+        "ar": "راجع مختصا مع الأدوية أو الحمل أو أمراض الكبد",
+        "fr": "Consulter en cas de médicaments, grossesse ou maladie hépatique",
+        "en": "Seek advice with medicines, pregnancy or liver disease"
+      },
+      "source": {
+        "manufacturer_catalog": "https://www.nowfoods.com/products/supplements",
+        "product_url": null,
+        "evidence_reference": "https://ods.od.nih.gov/factsheets/list-all/",
+        "verification": "pending_product_verification"
+      },
+      "price_mad": null,
+      "stock": null,
+      "image_url": null,
+      "publication_status": "draft",
+      "requires_label_and_claim_review": true
+    }
+  ]
+}
