@@ -11,7 +11,12 @@ export async function GET() {
     if (!result.ok) throw new Error('Catalog request failed');
     const rows = await result.json();
     if (!Array.isArray(rows)) throw new Error('Invalid catalog');
-    return Response.json({products:rows.map(row=>({...row.payload,id:row.id,price_mad:row.price_mad,stock:row.stock}))},{headers});
+    const products = rows.map(row => {
+      const p = row.payload;
+      if (!p || typeof p !== 'object' || Array.isArray(p) || !row.id || typeof p.commercial_name !== 'string' || typeof p.brand !== 'string' || !['name','main_ingredient_group','benefits','warnings'].every(k => ['ar','fr','en'].every(l => typeof p[k]?.[l] === 'string' && p[k][l].trim())) || typeof p.source?.manufacturer_catalog !== 'string' || !/^https:\/\//i.test(p.source.manufacturer_catalog)) throw new Error('Invalid approved product');
+      return {...p,id:row.id,price_mad:row.price_mad,stock:row.stock};
+    });
+    return Response.json({products},{headers});
   } catch {
     return Response.json({error:'Catalog unavailable'},{status:503,headers});
   }
